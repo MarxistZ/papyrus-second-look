@@ -1,0 +1,7 @@
+case,scroll,method,section_z,section_factor,hold,pixels,ct_mae,ct_ncc,nonzero_ref_pixels,ct_ncc_nonzero_ref
+PHerc1667_w038_005_square,PHerc1667,plate,7238,4,possible crossing,119025,30.93278313,0.26478909,116567,0.27384064
+PHerc1667_w038_005_square,PHerc1667,elastic,7238,4,possible crossing,119025,24.16807747,0.56062054,116567,0.54318802
+PHerc1667_w038_005_square,PHerc1667,mid_elastic,7238,4,possible crossing,119025,25.00030327,0.54740364,116567,0.53508517
+PHerc1667_w038_005_square,PHerc1667,vc,7238,4,possible crossing,119025,34.51013565,0.35270880,116567,0.33335043
+PHerc1667_w038_005_square,PHerc1667,guided,7238,4,possible crossing,119025,24.97868538,0.54496256,116567,0.53327316
+PHerc1667_w038_005_square,PHerc1667,half,7238,4,possible crossing,119025,23.76939964,0.57103342,116567,0.55450125

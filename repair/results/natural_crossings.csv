@@ -1,0 +1,19 @@
+case,scroll,turn,kind,method,masked_area_cm2,quads,cross_ac,cross_bd,cross_any,cross_all,initial_hold,offer
+PHerc0139_w036_000_conflict,PHerc0139,36,conflict,original,0.12301998,399,67,65,70,62,,
+PHerc0139_w036_000_conflict,PHerc0139,36,conflict,plate,0.12301998,399,49,49,49,49,,
+PHerc0139_w036_000_conflict,PHerc0139,36,conflict,elastic,0.12301998,399,72,73,76,69,,
+PHerc0139_w036_000_conflict,PHerc0139,36,conflict,mid_elastic,0.12301998,399,32,32,33,31,,
+PHerc0139_w036_000_conflict,PHerc0139,36,conflict,half,0.12301998,399,52,53,58,49,,
+PHerc0139_w036_000_conflict,PHerc0139,36,conflict,guided,0.12301998,399,39,40,44,36,possible crossing,False
+PHerc0139_w048_001_conflict,PHerc0139,48,conflict,original,0.36032445,1085,189,186,199,176,,
+PHerc0139_w048_001_conflict,PHerc0139,48,conflict,plate,0.36032445,1085,109,107,113,103,,
+PHerc0139_w048_001_conflict,PHerc0139,48,conflict,elastic,0.36032445,1085,176,175,183,168,,
+PHerc0139_w048_001_conflict,PHerc0139,48,conflict,mid_elastic,0.36032445,1085,11,10,11,10,,
+PHerc0139_w048_001_conflict,PHerc0139,48,conflict,half,0.36032445,1085,95,95,100,90,,
+PHerc0139_w048_001_conflict,PHerc0139,48,conflict,guided,0.36032445,1085,51,47,54,44,,False
+PHerc0139_w048_002_conflict,PHerc0139,48,conflict,original,0.12626269,400,62,62,62,62,,
+PHerc0139_w048_002_conflict,PHerc0139,48,conflict,plate,0.12626269,400,30,30,30,30,,
+PHerc0139_w048_002_conflict,PHerc0139,48,conflict,elastic,0.12626269,400,50,50,50,50,,
+PHerc0139_w048_002_conflict,PHerc0139,48,conflict,mid_elastic,0.12626269,400,0,0,0,0,,
+PHerc0139_w048_002_conflict,PHerc0139,48,conflict,half,0.12626269,400,10,10,10,10,,
+PHerc0139_w048_002_conflict,PHerc0139,48,conflict,guided,0.12626269,400,0,0,0,0,,True

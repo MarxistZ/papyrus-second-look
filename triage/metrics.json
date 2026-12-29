@@ -1,0 +1,218 @@
+{
+  "offered": {
+    "total": {
+      "n": 233,
+      "flagged": 60,
+      "positives": 51,
+      "random_expected": 13.28334,
+      "learned": {
+        "captured": 31,
+        "macro_auc": 0.89244
+      },
+      "weak_guide": {
+        "captured": 16,
+        "macro_auc": 0.54378
+      },
+      "angle": {
+        "captured": 24,
+        "macro_auc": 0.79074
+      },
+      "edge": {
+        "captured": 23,
+        "macro_auc": 0.71467
+      },
+      "iterations": {
+        "captured": 28,
+        "macro_auc": 0.8663
+      }
+    },
+    "by_scroll": {
+      "PHerc0139": {
+        "n": 67,
+        "flagged": 17,
+        "positives": 19,
+        "random_expected": 4.820896,
+        "learned": {
+          "captured": 11,
+          "auc": 0.820175
+        },
+        "weak_guide": {
+          "captured": 5,
+          "auc": 0.552632
+        },
+        "angle": {
+          "captured": 9,
+          "auc": 0.690789
+        },
+        "edge": {
+          "captured": 10,
+          "auc": 0.72807
+        },
+        "iterations": {
+          "captured": 9,
+          "auc": 0.815789
+        }
+      },
+      "PHerc0172": {
+        "n": 125,
+        "flagged": 32,
+        "positives": 10,
+        "random_expected": 2.56,
+        "learned": {
+          "captured": 10,
+          "auc": 0.950435
+        },
+        "weak_guide": {
+          "captured": 4,
+          "auc": 0.53087
+        },
+        "angle": {
+          "captured": 8,
+          "auc": 0.908696
+        },
+        "edge": {
+          "captured": 6,
+          "auc": 0.755652
+        },
+        "iterations": {
+          "captured": 8,
+          "auc": 0.889565
+        }
+      },
+      "PHerc1667": {
+        "n": 41,
+        "flagged": 11,
+        "positives": 22,
+        "random_expected": 5.902439,
+        "learned": {
+          "captured": 10,
+          "auc": 0.906699
+        },
+        "weak_guide": {
+          "captured": 7,
+          "auc": 0.547847
+        },
+        "angle": {
+          "captured": 7,
+          "auc": 0.772727
+        },
+        "edge": {
+          "captured": 7,
+          "auc": 0.660287
+        },
+        "iterations": {
+          "captured": 11,
+          "auc": 0.893541
+        }
+      }
+    }
+  },
+  "all": {
+    "total": {
+      "n": 540,
+      "flagged": 135,
+      "positives": 239,
+      "random_expected": 59.75,
+      "learned": {
+        "captured": 106,
+        "macro_auc": 0.90573
+      },
+      "weak_guide": {
+        "captured": 83,
+        "macro_auc": 0.67677
+      },
+      "angle": {
+        "captured": 98,
+        "macro_auc": 0.85236
+      },
+      "edge": {
+        "captured": 95,
+        "macro_auc": 0.77099
+      },
+      "iterations": {
+        "captured": 101,
+        "macro_auc": 0.86601
+      }
+    },
+    "by_scroll": {
+      "PHerc0139": {
+        "n": 180,
+        "flagged": 45,
+        "positives": 80,
+        "random_expected": 20.0,
+        "learned": {
+          "captured": 42,
+          "auc": 0.8445
+        },
+        "weak_guide": {
+          "captured": 32,
+          "auc": 0.6695
+        },
+        "angle": {
+          "captured": 37,
+          "auc": 0.784625
+        },
+        "edge": {
+          "captured": 38,
+          "auc": 0.722375
+        },
+        "iterations": {
+          "captured": 39,
+          "auc": 0.815875
+        }
+      },
+      "PHerc0172": {
+        "n": 180,
+        "flagged": 45,
+        "positives": 21,
+        "random_expected": 5.25,
+        "learned": {
+          "captured": 19,
+          "auc": 0.948787
+        },
+        "weak_guide": {
+          "captured": 11,
+          "auc": 0.682839
+        },
+        "angle": {
+          "captured": 17,
+          "auc": 0.896676
+        },
+        "edge": {
+          "captured": 13,
+          "auc": 0.802636
+        },
+        "iterations": {
+          "captured": 17,
+          "auc": 0.916292
+        }
+      },
+      "PHerc1667": {
+        "n": 180,
+        "flagged": 45,
+        "positives": 138,
+        "random_expected": 34.5,
+        "learned": {
+          "captured": 45,
+          "auc": 0.923913
+        },
+        "weak_guide": {
+          "captured": 40,
+          "auc": 0.677968
+        },
+        "angle": {
+          "captured": 44,
+          "auc": 0.875776
+        },
+        "edge": {
+          "captured": 44,
+          "auc": 0.787957
+        },
+        "iterations": {
+          "captured": 45,
+          "auc": 0.865856
+        }
+      }
+    }
+  }
+}

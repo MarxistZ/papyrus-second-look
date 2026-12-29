@@ -1,0 +1,1252 @@
+{
+  "vendor_commit": "4d992c060f542cb752879f5185bbf6e938a22e83",
+  "cases": [
+    {
+      "mesh": "PHerc0211",
+      "quarter": 1,
+      "window": [
+        67,
+        35,
+        83,
+        51
+      ],
+      "start_zyx": [
+        8448,
+        3840,
+        3968
+      ],
+      "anchor_zyx": [
+        8456,
+        3929,
+        4036
+      ],
+      "steps_uv": [
+        82,
+        82
+      ],
+      "valid_queries": 1721344,
+      "uncertain": 0,
+      "uniform": 24116,
+      "metrics": {
+        "upstream": {
+          "positive": 24113,
+          "diagonals": 126,
+          "missed_geometric": 1960,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 24113,
+            "groups8": 128,
+            "unreached": 4125,
+            "extra_seed_incidents": 126,
+            "cross_group_links": 0
+          }
+        },
+        "adaptive": {
+          "positive": 26073,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 24113,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "dilated": {
+          "positive": 56881,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 30808,
+          "components6": 1,
+          "axial": {
+            "targets": 24113,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "bridge": {
+          "positive": 24239,
+          "diagonals": 0,
+          "missed_geometric": 1836,
+          "outside_geometry": 2,
+          "components6": 1,
+          "axial": {
+            "targets": 24113,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        }
+      },
+      "ct": {
+        "common": {
+          "sum_uint8": 3157981,
+          "n": 24113,
+          "nonzero": 24113
+        },
+        "new": {
+          "sum_uint8": 255507,
+          "n": 1960,
+          "nonzero": 1960
+        },
+        "dilation_only": {
+          "sum_uint8": 3890680,
+          "n": 30808,
+          "nonzero": 30808
+        }
+      }
+    },
+    {
+      "mesh": "PHerc0211",
+      "quarter": 2,
+      "window": [
+        142,
+        35,
+        158,
+        51
+      ],
+      "start_zyx": [
+        8448,
+        3968,
+        3072
+      ],
+      "anchor_zyx": [
+        8461,
+        4020,
+        3162
+      ],
+      "steps_uv": [
+        83,
+        82
+      ],
+      "valid_queries": 1742336,
+      "uncertain": 0,
+      "uniform": 22001,
+      "metrics": {
+        "upstream": {
+          "positive": 21996,
+          "diagonals": 79,
+          "missed_geometric": 1702,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 21996,
+            "groups8": 128,
+            "unreached": 1989,
+            "extra_seed_incidents": 79,
+            "cross_group_links": 0
+          }
+        },
+        "adaptive": {
+          "positive": 23698,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 21996,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "dilated": {
+          "positive": 54764,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 31066,
+          "components6": 1,
+          "axial": {
+            "targets": 21996,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "bridge": {
+          "positive": 22075,
+          "diagonals": 0,
+          "missed_geometric": 1625,
+          "outside_geometry": 2,
+          "components6": 1,
+          "axial": {
+            "targets": 21996,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        }
+      },
+      "ct": {
+        "common": {
+          "sum_uint8": 2655772,
+          "n": 21996,
+          "nonzero": 21996
+        },
+        "new": {
+          "sum_uint8": 206155,
+          "n": 1702,
+          "nonzero": 1702
+        },
+        "dilation_only": {
+          "sum_uint8": 3739175,
+          "n": 31066,
+          "nonzero": 31066
+        }
+      }
+    },
+    {
+      "mesh": "PHerc0211",
+      "quarter": 3,
+      "window": [
+        217,
+        35,
+        233,
+        51
+      ],
+      "start_zyx": [
+        8320,
+        3328,
+        3200
+      ],
+      "anchor_zyx": [
+        8347,
+        3442,
+        3241
+      ],
+      "steps_uv": [
+        82,
+        82
+      ],
+      "valid_queries": 1721344,
+      "uncertain": 0,
+      "uniform": 25600,
+      "metrics": {
+        "upstream": {
+          "positive": 25597,
+          "diagonals": 204,
+          "missed_geometric": 2813,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 25597,
+            "groups8": 128,
+            "unreached": 3955,
+            "extra_seed_incidents": 204,
+            "cross_group_links": 0
+          }
+        },
+        "adaptive": {
+          "positive": 28410,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 25597,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "dilated": {
+          "positive": 54803,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 26393,
+          "components6": 1,
+          "axial": {
+            "targets": 25597,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "bridge": {
+          "positive": 25801,
+          "diagonals": 0,
+          "missed_geometric": 2626,
+          "outside_geometry": 17,
+          "components6": 1,
+          "axial": {
+            "targets": 25597,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        }
+      },
+      "ct": {
+        "common": {
+          "sum_uint8": 3303260,
+          "n": 25597,
+          "nonzero": 25597
+        },
+        "new": {
+          "sum_uint8": 357392,
+          "n": 2813,
+          "nonzero": 2813
+        },
+        "dilation_only": {
+          "sum_uint8": 3265164,
+          "n": 26393,
+          "nonzero": 26393
+        }
+      }
+    },
+    {
+      "mesh": "PHerc0139",
+      "quarter": 1,
+      "window": [
+        77,
+        174,
+        93,
+        190
+      ],
+      "start_zyx": [
+        4992,
+        2944,
+        2688
+      ],
+      "anchor_zyx": [
+        5059,
+        3069,
+        2720
+      ],
+      "steps_uv": [
+        80,
+        82
+      ],
+      "valid_queries": 1679360,
+      "uncertain": 0,
+      "uniform": 20336,
+      "metrics": {
+        "upstream": {
+          "positive": 20339,
+          "diagonals": 86,
+          "missed_geometric": 1506,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 20339,
+            "groups8": 128,
+            "unreached": 1828,
+            "extra_seed_incidents": 86,
+            "cross_group_links": 0
+          }
+        },
+        "adaptive": {
+          "positive": 21845,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 20339,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "dilated": {
+          "positive": 51258,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 29413,
+          "components6": 1,
+          "axial": {
+            "targets": 20339,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "bridge": {
+          "positive": 20425,
+          "diagonals": 0,
+          "missed_geometric": 1433,
+          "outside_geometry": 13,
+          "components6": 1,
+          "axial": {
+            "targets": 20339,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        }
+      },
+      "ct": {
+        "common": {
+          "sum_uint8": 1855713,
+          "n": 20339,
+          "nonzero": 20339
+        },
+        "new": {
+          "sum_uint8": 136463,
+          "n": 1506,
+          "nonzero": 1506
+        },
+        "dilation_only": {
+          "sum_uint8": 2659647,
+          "n": 29413,
+          "nonzero": 29396
+        }
+      }
+    },
+    {
+      "mesh": "PHerc0139",
+      "quarter": 2,
+      "window": [
+        162,
+        174,
+        178,
+        190
+      ],
+      "start_zyx": [
+        4864,
+        3328,
+        3968
+      ],
+      "anchor_zyx": [
+        4969,
+        3378,
+        4021
+      ],
+      "steps_uv": [
+        81,
+        82
+      ],
+      "valid_queries": 1700352,
+      "uncertain": 0,
+      "uniform": 19631,
+      "metrics": {
+        "upstream": {
+          "positive": 19631,
+          "diagonals": 63,
+          "missed_geometric": 938,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 19631,
+            "groups8": 128,
+            "unreached": 1883,
+            "extra_seed_incidents": 63,
+            "cross_group_links": 0
+          }
+        },
+        "adaptive": {
+          "positive": 20569,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 19631,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "dilated": {
+          "positive": 52399,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 31830,
+          "components6": 1,
+          "axial": {
+            "targets": 19631,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "bridge": {
+          "positive": 19694,
+          "diagonals": 0,
+          "missed_geometric": 880,
+          "outside_geometry": 5,
+          "components6": 1,
+          "axial": {
+            "targets": 19631,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        }
+      },
+      "ct": {
+        "common": {
+          "sum_uint8": 1931136,
+          "n": 19631,
+          "nonzero": 19629
+        },
+        "new": {
+          "sum_uint8": 92844,
+          "n": 938,
+          "nonzero": 938
+        },
+        "dilation_only": {
+          "sum_uint8": 3105419,
+          "n": 31830,
+          "nonzero": 31816
+        }
+      }
+    },
+    {
+      "mesh": "PHerc0139",
+      "quarter": 3,
+      "window": [
+        247,
+        174,
+        263,
+        190
+      ],
+      "start_zyx": [
+        4864,
+        3968,
+        2688
+      ],
+      "anchor_zyx": [
+        4967,
+        4083,
+        2706
+      ],
+      "steps_uv": [
+        82,
+        82
+      ],
+      "valid_queries": 1721344,
+      "uncertain": 0,
+      "uniform": 20188,
+      "metrics": {
+        "upstream": {
+          "positive": 20184,
+          "diagonals": 4,
+          "missed_geometric": 990,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 20184,
+            "groups8": 128,
+            "unreached": 132,
+            "extra_seed_incidents": 4,
+            "cross_group_links": 0
+          }
+        },
+        "adaptive": {
+          "positive": 21174,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 20184,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "dilated": {
+          "positive": 52952,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 31778,
+          "components6": 1,
+          "axial": {
+            "targets": 20184,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "bridge": {
+          "positive": 20188,
+          "diagonals": 0,
+          "missed_geometric": 986,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 20184,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        }
+      },
+      "ct": {
+        "common": {
+          "sum_uint8": 2018389,
+          "n": 20184,
+          "nonzero": 20183
+        },
+        "new": {
+          "sum_uint8": 96219,
+          "n": 990,
+          "nonzero": 990
+        },
+        "dilation_only": {
+          "sum_uint8": 3151263,
+          "n": 31778,
+          "nonzero": 31777
+        }
+      }
+    },
+    {
+      "mesh": "PHerc0172",
+      "quarter": 1,
+      "window": [
+        163,
+        307,
+        179,
+        323
+      ],
+      "start_zyx": [
+        7168,
+        5120,
+        5248
+      ],
+      "anchor_zyx": [
+        7234,
+        5226,
+        5279
+      ],
+      "steps_uv": [
+        82,
+        80
+      ],
+      "valid_queries": 1679360,
+      "uncertain": 0,
+      "uniform": 19955,
+      "metrics": {
+        "upstream": {
+          "positive": 19962,
+          "diagonals": 1,
+          "missed_geometric": 913,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 19962,
+            "groups8": 128,
+            "unreached": 57,
+            "extra_seed_incidents": 1,
+            "cross_group_links": 0
+          }
+        },
+        "adaptive": {
+          "positive": 20875,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 19962,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "dilated": {
+          "positive": 52730,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 31855,
+          "components6": 1,
+          "axial": {
+            "targets": 19962,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "bridge": {
+          "positive": 19963,
+          "diagonals": 0,
+          "missed_geometric": 912,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 19962,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        }
+      },
+      "ct": {
+        "common": {
+          "sum_uint8": 1707063,
+          "n": 19962,
+          "nonzero": 19956
+        },
+        "new": {
+          "sum_uint8": 76882,
+          "n": 913,
+          "nonzero": 912
+        },
+        "dilation_only": {
+          "sum_uint8": 2803149,
+          "n": 31855,
+          "nonzero": 31841
+        }
+      }
+    },
+    {
+      "mesh": "PHerc0172",
+      "quarter": 2,
+      "window": [
+        335,
+        307,
+        351,
+        323
+      ],
+      "start_zyx": [
+        7424,
+        2944,
+        7040
+      ],
+      "anchor_zyx": [
+        7526,
+        3009,
+        7049
+      ],
+      "steps_uv": [
+        84,
+        84
+      ],
+      "valid_queries": 1806336,
+      "uncertain": 0,
+      "uniform": 21792,
+      "metrics": {
+        "upstream": {
+          "positive": 21796,
+          "diagonals": 77,
+          "missed_geometric": 2230,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 21796,
+            "groups8": 128,
+            "unreached": 1308,
+            "extra_seed_incidents": 77,
+            "cross_group_links": 0
+          }
+        },
+        "adaptive": {
+          "positive": 24026,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 21796,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "dilated": {
+          "positive": 49253,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 25227,
+          "components6": 1,
+          "axial": {
+            "targets": 21796,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "bridge": {
+          "positive": 21873,
+          "diagonals": 0,
+          "missed_geometric": 2160,
+          "outside_geometry": 7,
+          "components6": 1,
+          "axial": {
+            "targets": 21796,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        }
+      },
+      "ct": {
+        "common": {
+          "sum_uint8": 2457706,
+          "n": 21796,
+          "nonzero": 21786
+        },
+        "new": {
+          "sum_uint8": 246898,
+          "n": 2230,
+          "nonzero": 2227
+        },
+        "dilation_only": {
+          "sum_uint8": 2870213,
+          "n": 25227,
+          "nonzero": 25212
+        }
+      }
+    },
+    {
+      "mesh": "PHerc0172",
+      "quarter": 3,
+      "window": [
+        507,
+        307,
+        523,
+        323
+      ],
+      "start_zyx": [
+        7296,
+        1280,
+        4096
+      ],
+      "anchor_zyx": [
+        7333,
+        1310,
+        4193
+      ],
+      "steps_uv": [
+        82,
+        82
+      ],
+      "valid_queries": 1721344,
+      "uncertain": 0,
+      "uniform": 21238,
+      "metrics": {
+        "upstream": {
+          "positive": 21243,
+          "diagonals": 41,
+          "missed_geometric": 1496,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 21243,
+            "groups8": 128,
+            "unreached": 1368,
+            "extra_seed_incidents": 41,
+            "cross_group_links": 0
+          }
+        },
+        "adaptive": {
+          "positive": 22739,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 21243,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "dilated": {
+          "positive": 52799,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 30060,
+          "components6": 1,
+          "axial": {
+            "targets": 21243,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "bridge": {
+          "positive": 21284,
+          "diagonals": 0,
+          "missed_geometric": 1455,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 21243,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        }
+      },
+      "ct": {
+        "common": {
+          "sum_uint8": 2843281,
+          "n": 21243,
+          "nonzero": 21243
+        },
+        "new": {
+          "sum_uint8": 199918,
+          "n": 1496,
+          "nonzero": 1496
+        },
+        "dilation_only": {
+          "sum_uint8": 3978594,
+          "n": 30060,
+          "nonzero": 30060
+        }
+      }
+    },
+    {
+      "mesh": "PHercParis4",
+      "quarter": 1,
+      "window": [
+        94,
+        131,
+        110,
+        147
+      ],
+      "start_zyx": [
+        2048,
+        512,
+        640
+      ],
+      "anchor_zyx": [
+        2172,
+        635,
+        706
+      ],
+      "steps_uv": [
+        87,
+        83
+      ],
+      "valid_queries": 1848576,
+      "uncertain": 0,
+      "uniform": 16705,
+      "metrics": {
+        "upstream": {
+          "positive": 16705,
+          "diagonals": 786,
+          "missed_geometric": 1260,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 16705,
+            "groups8": 128,
+            "unreached": 10311,
+            "extra_seed_incidents": 786,
+            "cross_group_links": 0
+          }
+        },
+        "adaptive": {
+          "positive": 17965,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 16705,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "dilated": {
+          "positive": 37637,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 19672,
+          "components6": 1,
+          "axial": {
+            "targets": 16705,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "bridge": {
+          "positive": 17491,
+          "diagonals": 0,
+          "missed_geometric": 557,
+          "outside_geometry": 83,
+          "components6": 1,
+          "axial": {
+            "targets": 16705,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        }
+      },
+      "ct": {
+        "common": {
+          "sum_uint8": 121119,
+          "n": 16705,
+          "nonzero": 2871
+        },
+        "new": {
+          "sum_uint8": 12662,
+          "n": 1260,
+          "nonzero": 240
+        },
+        "dilation_only": {
+          "sum_uint8": 236155,
+          "n": 19672,
+          "nonzero": 3329
+        }
+      }
+    },
+    {
+      "mesh": "PHercParis4",
+      "quarter": 2,
+      "window": [
+        197,
+        131,
+        213,
+        147
+      ],
+      "start_zyx": [
+        2176,
+        896,
+        1664
+      ],
+      "anchor_zyx": [
+        2234,
+        1000,
+        1766
+      ],
+      "steps_uv": [
+        268,
+        214
+      ],
+      "valid_queries": 14682112,
+      "uncertain": 0,
+      "uniform": 54030,
+      "metrics": {
+        "upstream": {
+          "positive": 54037,
+          "diagonals": 555,
+          "missed_geometric": 1596,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 54037,
+            "groups8": 373,
+            "unreached": 961,
+            "extra_seed_incidents": 20,
+            "cross_group_links": 0
+          }
+        },
+        "adaptive": {
+          "positive": 55633,
+          "diagonals": 523,
+          "missed_geometric": 0,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 54037,
+            "groups8": 373,
+            "unreached": 258,
+            "extra_seed_incidents": 12,
+            "cross_group_links": 0
+          }
+        },
+        "dilated": {
+          "positive": 102048,
+          "diagonals": 350,
+          "missed_geometric": 0,
+          "outside_geometry": 46415,
+          "components6": 1,
+          "axial": {
+            "targets": 54037,
+            "groups8": 373,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 55
+          }
+        },
+        "bridge": {
+          "positive": 54550,
+          "diagonals": 0,
+          "missed_geometric": 1530,
+          "outside_geometry": 447,
+          "components6": 1,
+          "axial": {
+            "targets": 54037,
+            "groups8": 373,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        }
+      },
+      "ct": {
+        "common": {
+          "sum_uint8": 89665,
+          "n": 54037,
+          "nonzero": 1898
+        },
+        "new": {
+          "sum_uint8": 3939,
+          "n": 1596,
+          "nonzero": 85
+        },
+        "dilation_only": {
+          "sum_uint8": 69215,
+          "n": 46415,
+          "nonzero": 1405
+        }
+      }
+    },
+    {
+      "mesh": "PHercParis4",
+      "quarter": 3,
+      "window": [
+        300,
+        131,
+        316,
+        147
+      ],
+      "start_zyx": [
+        2176,
+        768,
+        640
+      ],
+      "anchor_zyx": [
+        2256,
+        849,
+        676
+      ],
+      "steps_uv": [
+        95,
+        88
+      ],
+      "valid_queries": 2140160,
+      "uncertain": 0,
+      "uniform": 20122,
+      "metrics": {
+        "upstream": {
+          "positive": 20123,
+          "diagonals": 39,
+          "missed_geometric": 950,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 20123,
+            "groups8": 128,
+            "unreached": 914,
+            "extra_seed_incidents": 39,
+            "cross_group_links": 0
+          }
+        },
+        "adaptive": {
+          "positive": 21073,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 20123,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "dilated": {
+          "positive": 52891,
+          "diagonals": 0,
+          "missed_geometric": 0,
+          "outside_geometry": 31818,
+          "components6": 1,
+          "axial": {
+            "targets": 20123,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        },
+        "bridge": {
+          "positive": 20162,
+          "diagonals": 0,
+          "missed_geometric": 911,
+          "outside_geometry": 0,
+          "components6": 1,
+          "axial": {
+            "targets": 20123,
+            "groups8": 128,
+            "unreached": 0,
+            "extra_seed_incidents": 0,
+            "cross_group_links": 0
+          }
+        }
+      },
+      "ct": {
+        "common": {
+          "sum_uint8": 235126,
+          "n": 20123,
+          "nonzero": 9318
+        },
+        "new": {
+          "sum_uint8": 13130,
+          "n": 950,
+          "nonzero": 517
+        },
+        "dilation_only": {
+          "sum_uint8": 335920,
+          "n": 31818,
+          "nonzero": 12079
+        }
+      }
+    }
+  ],
+  "whole": {
+    "witnessed": 12399935,
+    "uniform": 11726282,
+    "upstream": 11726295,
+    "witnessed_not_upstream": 673641,
+    "upstream_not_witnessed": 1,
+    "uniform_not_upstream": 2895,
+    "upstream_not_uniform": 2908,
+    "upstream_only_examples_xyz": [
+      [
+        3403,
+        3975,
+        9169
+      ]
+    ],
+    "upstream_hits_outside_dump": 0,
+    "mesh": "PHerc0211",
+    "steps_uv": [
+      107,
+      122
+    ],
+    "valid_queries": 286630316
+  }
+}

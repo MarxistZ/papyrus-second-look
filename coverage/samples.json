@@ -1,0 +1,50 @@
+{
+  "PHerc0211": {
+    "mesh": "PHerc0211/segments/20261028201525-crop1711-lines123-v9/mesh/20261028201525-on-20250821151803-9.362um.tifxyz",
+    "volume": "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr",
+    "shape_zyx": [19416, 7948, 7948],
+    "micrometers": 9.362,
+    "sha256": {
+      "x.tif": "f0e5b5ddffa853112e730f43b02693cff69f7abbef12b16068786735fd774a6d",
+      "y.tif": "258708247c94bec01c4563e66e14f9689421e6ce1ee51f6d50c566267a188d4e",
+      "z.tif": "f8dc5b4c3a7e54bc27945d002bc3f7a617ee6be76ff960bde1653da2550b42ca",
+      "meta.json": "226a79efac5de59e45f21eba9488d70d98ca58881c05a6e64a6f7a104468ac20"
+    }
+  },
+  "PHerc0139": {
+    "mesh": "PHerc0139/segments/20250108000000-w025_2025010863/mesh/20250108000000-on-20250728140407-9.362um.tifxyz",
+    "volume": "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr",
+    "shape_zyx": [20974, 6621, 6621],
+    "micrometers": 9.362,
+    "sha256": {
+      "x.tif": "ff1f6aad64f3c29194f78b627aec196b534f4746d8cdae240aba9f8ae4fe36fe",
+      "y.tif": "a6850b1923ac23892bfc1e6da5f3aa55680d58e4f6662380564fbc4b5d64d370",
+      "z.tif": "f4b958977c488b6e163c528f43ad04d78328c6ba4fd0e6a6807336fcc9e61625",
+      "meta.json": "f5f367e36f64ea0bda614923c7b620ccc06f2045467a8ad13bd5a8198d08500a"
+    }
+  },
+  "PHerc0172": {
+    "mesh": "PHerc0172/segments/20250917143559-w062_20250917143559205_flatboi/mesh/20250917143559-on-20261206143101-7.91um.tifxyz",
+    "volume": "PHerc0172/volumes/20261206143101-7.910um-53keV-vctomo-pag80-masked.zarr",
+    "shape_zyx": [20820, 6700, 9100],
+    "micrometers": 7.91,
+    "sha256": {
+      "x.tif": "78d43d425cc5de264a365dc17757a8f0c204b9bdf8cef2484450c6ebad2422c2",
+      "y.tif": "138a63f980b1c2d952ce1eb6c9c98fbfa8ef0f6ad4ce341c24215f80bc10b247",
+      "z.tif": "74be80fe44c0cdec5880bc2441023f46c2536df954c8c315e70e0f42f3abf9b6",
+      "meta.json": "a6e014e692fa01bac16a06d1f98c4d6ae02bc5426c19979a7f141c9c89dbd381"
+    }
+  },
+  "PHercParis4": {
+    "mesh": "PHercParis4/segments/20260623171929-w128-129/mesh/20260623171929-on-20260310170716-45.532um.tifxyz",
+    "volume": "PHercParis4/volumes/20260310170716-45.532um-11.0m-74keV-masked.zarr",
+    "shape_zyx": [4071, 2264, 2264],
+    "micrometers": 45.532,
+    "sha256": {
+      "x.tif": "acbe8554e4535108de1f20d1b53f753d30140d117179641825b1bf45fa219e17",
+      "y.tif": "80816de47f7ddc4d67a76cfd293ba73948f4edf767b9cfb0a6723a3a31c8f898",
+      "z.tif": "d9b70d9984c277a4fa5a2bc3489eca169cd141b20410228867e9dcce15aa1750",
+      "meta.json": "13ca0970e74d687529274980f2a7f82319ab38e66b1937598fc56ed4162c521d"
+    }
+  }
+}

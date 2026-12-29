@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Second Look · CT inspection</title>
+<style>
+:root{color-scheme:dark;--ink:#edf2f0;--dim:#a9bdc0;--line:#344344;--paper:#131b1e;--mint:#65e7c0;--amber:#ffbf69}
+*{box-sizing:border-box}
+body{margin:0;background:#101719;color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(1160px,95%);margin:auto;padding:20px 0}
+.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;padding-bottom:14px;border-bottom:1px solid var(--line)}
+h1{font-size:23px;letter-spacing:-.5px;line-height:1;margin:0;padding-right:16px;border-right:1px solid var(--line)}
+.mark{color:var(--mint);font:600 12px ui-monospace,monospace;letter-spacing:1px}
+.tag{color:var(--amber);font:600 12px ui-monospace,monospace;border:1px solid #725639;border-radius:5px;padding:4px 9px}
+button,select,textarea{color:var(--ink);background:#1e2b2e;border:1px solid #455556;border-radius:6px;font:inherit;padding:6px 10px}
+button,select,input{cursor:pointer}
+button:disabled{opacity:.45;cursor:default}
+button:hover:enabled,select:hover{background:#2c4043}
+input[type=range]{accent-color:var(--mint);width:100%;min-width:60px}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+.slices{padding:12px 0;display:grid;grid-template-columns:max-content auto 1fr auto auto;align-items:center;gap:10px}
+output,.numeric{font:14px ui-monospace,monospace;font-variant-numeric:tabular-nums}
+#zread{min-width:86px;color:var(--mint);font-weight:bold}
+.panes{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+figure{margin:0;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--paper)}
+figcaption,.info{padding:9px 12px;display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;color:var(--dim);font-size:13px}
+figcaption label{display:flex;align-items:center;gap:8px}
+.info{font:12px ui-monospace,monospace}
+canvas{display:block;width:100%;aspect-ratio:1;image-rendering:pixelated;cursor:crosshair;touch-action:manipulation;background:#000}
+.controls{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:18px;align-items:center;margin:14px 0}
+.controls label{font-size:13px;color:var(--dim);display:grid;grid-template-columns:min-content 1fr 32px;align-items:center;gap:8px}
+.key{display:inline-flex;align-items:center;gap:6px}
+.key i{height:9px;width:9px;border-radius:2px;background:var(--color)}
+#legend{color:var(--dim);font-size:13px}
+#cursor{padding:9px 0;min-height:36px}
+p{margin:6px 0}
+details{margin:12px 0;padding:10px 0;border-block:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600}
+textarea{display:block;width:100%;resize:vertical;margin:10px 0}
+small,footer,.hint{color:var(--dim);font-size:13px}
+a{color:var(--mint)}
+footer{padding-bottom:10px}
+@media(max-width:760px){.panes{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr}.slices{grid-template-columns:max-content auto 1fr auto}.slices span{display:none}figcaption{padding:6px 9px}main{padding-top:12px}header{gap:10px}h1{font-size:19px}select{max-width:205px}.row{gap:8px}#cursor{font-size:12px}}
+</style>
+<main>
+  <header class="row">
+    <div class="row"><h1>Second Look</h1><span id="specimen" class="mark">CT INSPECTION</span></div>
+    <span class="tag">HUMAN REVIEW REQUIRED</span>
+  </header>
+  <div class="slices">
+    <output for="z" id="zread"></output>
+    <button id="prev" aria-label="Previous slice">←</button>
+    <input aria-label="Axial slice" id="z" type="range" min="0" max="16" value="8">
+    <button id="next" aria-label="Next slice">→</button>
+    <span id="pitch" class="hint"></span>
+  </div>
+  <section class="panes" aria-label="Two synchronized sections">
+    <figure>
+      <figcaption><label>Left <select id="left"></select></label><span id="lcount"></span></figcaption>
+      <canvas id="a" width="256" height="256" aria-label="Left CT section"></canvas>
+      <div class="info"><span id="axis"></span><span>+X → &nbsp; +Y ↓</span></div>
+    </figure>
+    <figure>
+      <figcaption><label>Right <select id="right"></select></label><span id="rcount"></span></figcaption>
+      <canvas id="b" width="256" height="256" aria-label="Right CT section"></canvas>
+      <div class="info"><span id="extent"></span><span>XY · native voxels</span></div>
+    </figure>
+  </section>
+  <output style="display:block" id="cursor">Point at a voxel to read both masks. Click to pin its coordinates.</output>
+  <div id="legend" class="row"></div>
+  <section class="controls" aria-label="Display settings">
+    <label>Black <input id="black" type="range" min="0" max="254"><output id="bo"></output></label>
+    <label>White <input id="white" type="range" min="1" max="255"><output id="wo"></output></label>
+    <label>Overlay <input id="alpha" type="range" min="0" max="100" value="92"><output id="ao"></output></label>
+    <button id="reset">Reset view</button>
+  </section>
+  <p id="scope"></p>
+  <p class="hint">Both views use the same CT samples and contrast. Arrow keys step through Z. Press H to hide or restore overlays. A coloured voxel intersects the mathematical surface; check the actual layers in adjacent sections.</p>
+  <details>
+    <summary>Record an observation</summary>
+    <p class="hint">Click the scan to pin an XYZ coordinate. Changing depth moves the point to the new slice. The note stays on this page until you save a local JSON file. This viewer cannot accept or edit a repair.</p>
+    <textarea id="note" maxlength="4000" rows="3" aria-label="Inspection note" placeholder="Which fibre or adjacent layer needs another look?"></textarea>
+    <div class="row"><button id="save" disabled>Save observation</button><button id="unpin">Clear point</button><small id="state"></small></div>
+  </details>
+  <footer id="credit"></footer>
+</main>
+<script type="application/json" id="stack">@@STACK@@</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id), D=JSON.parse(el("stack").textContent);
+const [nz,ny,nx]=D.size,[oz,oy,ox]=D.origin,n=ny*nx;
+const unpack=text=>Uint8Array.from(atob(text),c=>c.charCodeAt(0));
+const ct=unpack(D.voxels),flags=unpack(D.flags);
+if(ct.length!==n*nz||flags.length!==n*nz||nx!==256||ny!==256||nz!==17)throw Error("Invalid stack");
+const modes=[
+  ["ct","CT only"],["before","Before repair"],["after","Rim correction"],["delta","Changes"],
+  ...(D.demo?[["ref","Hidden reference"],["blend","50:50 blend"],["compare","Repair vs reference"]]:[])
+];
+const palette={
+  before:["Before only",[140,172,255]],after:["Proposal",[45,244,191]],both:["Both surfaces",[238,244,251]],
+  uncertain:["Unresolved",[255,76,129]],ref:["Reference",[255,178,55]],blend:["Blend",[210,153,255]]
+};
+for(const side of ["left","right"]){
+  for(const [value,label] of modes)el(side).add(new Option(label,value));
+}
+for(const [key,[name,color]] of Object.entries(palette)){
+  if(!D.demo&&(key==="ref"||key==="blend"))continue;
+  const item=document.createElement("span"),box=document.createElement("i");
+  item.className="key";box.style.setProperty("--color",`rgb(${color})`);
+  item.append(box,document.createTextNode(name));el("legend").append(item);
+}
+el("pitch").textContent=`${Number(D.pitch).toFixed(3)} µm / voxel`;
+el("axis").textContent=`X ${ox}–${ox+nx-1} · Y ${oy}–${oy+ny-1}`;
+el("extent").textContent=`${(nx*D.pitch/1000).toFixed(2)} mm across`;
+el("specimen").textContent=D.demo?"PHerc0139 / w026":"LOCAL CT / "+D.data_id.slice(0,10);
+el("scope").textContent=D.demo
+  ?"First scheduled square on winding 026. The fit did not see the 529 hidden vertices. Compare the blend, the rim correction and the released trace on these 17 slices. The reference trace can itself be wrong."
+  :`Local proposal: ${D.sites} changed grid positions. Verify scan identity, alignment and pitch. These 17 slices cover only part of the selected window. Empty space beyond the mask is unlabelled.`;
+if(D.demo){
+  el("credit").append("Vesuvius Challenge – CT Scans of Herculaneum Papyri, Angelotti et al. · PHerc0139 / 20250728140407. Cropped, contrast-adjusted and overlaid for noncommercial research. ");
+  for(const [text,href] of [["Attribution","https://scrollprize.org/data#how-to-cite"],["CC BY-NC 4.0","https://creativecommons.org/licenses/by-nc/4.0/"]]){
+    const link=document.createElement("a");link.href=href;link.textContent=text;link.rel="noreferrer";el("credit").append(link," ");
+  }
+}else el("credit").textContent="Local scan crop embedded. Respect the source data licence and access restrictions. Keep private scans and notes local.";
+let pinned=null,hover=null,hidden=false;
+function which(mode,f){
+  if(mode==="ct")return "";
+  if(mode==="ref")return f&16?"ref":"";
+  if(mode==="blend")return f&32?"blend":"";
+  if(mode==="before")return f&4?"uncertain":f&1?"before":"";
+  if(mode==="after")return f&8?"uncertain":f&2?"after":"";
+  if(mode==="compare")return f&8?"uncertain":(f&18)===18?"both":f&2?"after":f&16?"ref":"";
+  return f&12?"uncertain":(f&3)===3?"both":f&2?"after":f&1?"before":"";
+}
+function locate(){
+  const p=pinned||hover;
+  el("save").disabled=!(pinned&&el("note").value.trim());
+  el("state").textContent=pinned?`Pinned: ${ox+pinned.x}, ${oy+pinned.y}, ${oz+Number(el("z").value)}`:"No point pinned";
+  if(!p){el("cursor").textContent="Point at a voxel to read both masks. Click to pin its coordinates.";return}
+  const z=Number(el("z").value),i=z*n+p.y*nx+p.x,f=flags[i];
+  const status=(hit,unknown)=>f&unknown?"unresolved":f&hit?"hit":"–";
+  el("cursor").textContent=`${pinned?"Pinned · ":""}XYZ ${ox+p.x}, ${oy+p.y}, ${oz+z} · CT ${ct[i]} · before ${status(1,4)} · proposal ${status(2,8)}`+
+    (D.demo?` · reference ${status(16,0)} · blend ${status(32,0)}`:"");
+}
+function paint(){
+  const z=Number(el("z").value),lo=Number(el("black").value),hi=Number(el("white").value),alpha=hidden?0:Number(el("alpha").value)/100;
+  el("bo").textContent=lo;el("wo").textContent=hi;el("ao").textContent=Math.round(alpha*100)+"%";
+  el("zread").textContent=`Z = ${oz+z}`;el("prev").disabled=z===0;el("next").disabled=z===nz-1;
+  for(const [display,pane,count] of [["left","a","lcount"],["right","b","rcount"]]){
+    const mode=el(display).value,ctx=el(pane).getContext("2d"),image=ctx.createImageData(nx,ny);
+    let marked=0;
+    for(let j=0;j<n;j++){
+      const i=z*n+j,v=Math.max(0,Math.min(255,255*(ct[i]-lo)/(hi-lo))),key=which(mode,flags[i]);
+      if(key)marked++;
+      for(let k=0;k<3;k++)image.data[4*j+k]=key?v*(1-alpha)+alpha*palette[key][1][k]:v;
+      image.data[4*j+3]=255;
+    }
+    ctx.putImageData(image,0,0);
+    if(pinned){ctx.lineWidth=1;ctx.strokeStyle="#ffffff";ctx.strokeRect(pinned.x-3.5,pinned.y-3.5,8,8);ctx.strokeStyle="#111";ctx.strokeRect(pinned.x-4.5,pinned.y-4.5,10,10)}
+    el(count).textContent=mode==="ct"?"Raw intensity":!alpha?"Masks hidden":`${marked} marked voxels`;
+  }
+  locate();
+}
+function reset(){
+  el("left").value=D.demo?"ref":"before";el("right").value="after";el("z").value="8";
+  el("black").value=D.lo;el("white").value=D.hi;el("alpha").value=92;
+  hidden=false;pinned=null;hover=null;paint();
+}
+function move(by){el("z").value=Math.max(0,Math.min(nz-1,Number(el("z").value)+by));paint()}
+el("prev").onclick=()=>move(-1);el("next").onclick=()=>move(1);el("reset").onclick=reset;
+el("unpin").onclick=()=>{pinned=null;paint()};
+el("note").oninput=locate;
+for(const id of ["left","right","z","alpha","black","white"])el(id).oninput=()=>{
+  if(id==="alpha")hidden=false;
+  if(+el("black").value>=+el("white").value){
+    if(id==="black")el("white").value=+el("black").value+1;
+    else el("black").value=+el("white").value-1;
+  }
+  paint();
+};
+document.addEventListener("keydown",e=>{
+  if(["INPUT","TEXTAREA","SELECT"].includes(e.target.tagName)||e.ctrlKey||e.altKey||e.metaKey)return;
+  if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();move(e.key==="ArrowLeft"?-1:1)}
+  if(e.key.toLowerCase()==="h"&&!e.repeat){hidden=!hidden;paint()}
+});
+for(const c of [el("a"),el("b")]){
+  function point(e){
+    const b=c.getBoundingClientRect();
+    return {x:Math.max(0,Math.min(nx-1,Math.floor(nx*(e.clientX-b.left)/b.width))),
+            y:Math.max(0,Math.min(ny-1,Math.floor(ny*(e.clientY-b.top)/b.height)))};
+  }
+  c.onpointermove=e=>{hover=point(e);locate()};
+  c.onpointerleave=()=>{hover=null;locate()};
+  c.onclick=e=>{pinned=point(e);paint()};
+}
+el("save").onclick=()=>{
+  if(!pinned||!el("note").value.trim())return;
+  const xyz=[ox+pinned.x,oy+pinned.y,oz+Number(el("z").value)],i=Number(el("z").value)*n+pinned.y*nx+pinned.x;
+  const entry={type:"observation",stack_sha256:D.data_id,masked_chart_sha256:D.input,box_rc_hw:D.box,xyz,ct:ct[i],
+    coverage_bits:flags[i]&15,comment:el("note").value.trim()};
+  const url=URL.createObjectURL(new Blob([JSON.stringify(entry,null,2)+"\n"],{type:"application/json"}));
+  const a=document.createElement("a");a.download=`observation-${xyz.join("-")}.json`;a.href=url;a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+reset();
+</script>
+</html>

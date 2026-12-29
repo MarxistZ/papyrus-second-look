@@ -1,0 +1,13 @@
+scroll,turn,sites,status,row,col,height,width,guide_support,bracket_rim,bracket_fill,min_edge,max_edge,reversals,cross_any,hold,written
+PHerc0139,26,0,no interior hole,,,,,,,,,,,,,
+PHerc0139,32,0,no interior hole,,,,,,,,,,,,,
+PHerc0139,42,0,no interior hole,,,,,,,,,,,,,
+PHerc0139,55,4,HOLD,83,5,10,10,0.00000000,0.00000000,0.00000000,0.83401519,2.29944658,2,,distortion or fold; weak or conflicting adjacent turns,False
+PHerc0172,56,0,no interior hole,,,,,,,,,,,,,
+PHerc0172,68,1,REVIEW,602,634,9,9,1.00000000,1.00000000,1.00000000,0.95203292,0.98155987,0,0,,True
+PHerc0172,80,0,no interior hole,,,,,,,,,,,,,
+PHerc0172,92,0,no interior hole,,,,,,,,,,,,,
+PHerc1667,29,0,no interior hole,,,,,,,,,,,,,
+PHerc1667,32,130,HOLD,1359,1544,18,21,0.39230769,0.00000000,0.12307692,0.50629407,1.32240880,68,,distortion or fold; weak or conflicting adjacent turns; possible crossing,False
+PHerc1667,35,0,no interior hole,,,,,,,,,,,,,
+PHerc1667,38,0,no interior hole,,,,,,,,,,,,,

@@ -1,0 +1,19 @@
+case,scroll,method,section_z,section_factor,hold
+PHerc0139_w036_000_conflict,PHerc0139,plate,6666,1,possible crossing
+PHerc0139_w036_000_conflict,PHerc0139,elastic,6666,1,possible crossing
+PHerc0139_w036_000_conflict,PHerc0139,mid_elastic,6666,1,possible crossing
+PHerc0139_w036_000_conflict,PHerc0139,vc,6666,1,possible crossing
+PHerc0139_w036_000_conflict,PHerc0139,guided,6666,1,possible crossing
+PHerc0139_w036_000_conflict,PHerc0139,half,6666,1,possible crossing
+PHerc0139_w048_001_conflict,PHerc0139,plate,6506,1,triangle intersects a guide
+PHerc0139_w048_001_conflict,PHerc0139,elastic,6506,1,triangle intersects a guide
+PHerc0139_w048_001_conflict,PHerc0139,mid_elastic,6506,1,triangle intersects a guide
+PHerc0139_w048_001_conflict,PHerc0139,vc,6506,1,triangle intersects a guide
+PHerc0139_w048_001_conflict,PHerc0139,guided,6506,1,triangle intersects a guide
+PHerc0139_w048_001_conflict,PHerc0139,half,6506,1,triangle intersects a guide
+PHerc0139_w048_002_conflict,PHerc0139,plate,4718,1,
+PHerc0139_w048_002_conflict,PHerc0139,elastic,4718,1,
+PHerc0139_w048_002_conflict,PHerc0139,mid_elastic,4718,1,
+PHerc0139_w048_002_conflict,PHerc0139,vc,4718,1,
+PHerc0139_w048_002_conflict,PHerc0139,guided,4718,1,
+PHerc0139_w048_002_conflict,PHerc0139,half,4718,1,
