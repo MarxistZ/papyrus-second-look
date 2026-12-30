@@ -1,0 +1,62 @@
+{
+  "date_utc": "2026-12-30",
+  "scope": "Same inputs and frozen geometry solver on two arm64 environments. No additional holdout samples.",
+  "base_commit": "c89fc2e4b07f24a67d8302f188ab23180bac626e",
+  "protocol_manifest_sha256": "52582b607e1c20e1d45ec13abac98c0732aa0d61d8a0eb6f82ac57eb46b98910",
+  "data_manifest_sha256": "500a3382654fe560ebf24fc961ed05b031f58b934da770cde864e6c56d71707d",
+  "export_check_sha256": "139ed1e4850ce73b0a6fc5c5efde2ed66eb1900fd5c6511c73386ff6b5a5a7d8",
+  "coordinate_drift_sha256": "fdde963ed7776b501549ed4f651a981cdf844f2ac52eae6c54faf2419a69ba6f",
+  "geometry_input_files": 168,
+  "geometry_input_bytes": 522351493,
+  "environment": {
+    "baseline": "macOS arm64",
+    "repeat": "Debian 12.15 arm64, isolated local container with networking disabled during all fits",
+    "base_image": "debian@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c",
+    "gcc": "12.2.0-14+deb12u1",
+    "compiler_package_list_sha256": "fd68133f883b5117849c1e1210d0f06dbd58991f6c6f3bab4232ddf4ca5658fc",
+    "cpython": "3.12.13",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "tifffile": "2026.3.3",
+    "pillow": "12.2.0",
+    "zarr": "3.1.5",
+    "linux_benchmark_workers": 2,
+    "blas_threads": 1
+  },
+  "checks": {
+    "masked_windows": 900,
+    "geometry_rows": 6840,
+    "blends": 1080,
+    "crossing_rows": 5400,
+    "development_conflict_rows": 18,
+    "paired_sites": 299880,
+    "sites_with_at_least_one_different_float32_bit": 147262,
+    "macos_prediction_npz_sha256": "f9729fe1d0395847a7223e489f7a4fb88e03effffb9c6c3668bbd21087a3f80c",
+    "linux_prediction_npz_sha256": "533f6867eee597a7b60bad55a4a2c85705a494e36e64c196f023d677ec3353e2",
+    "first_strict_mismatch": "PHerc0139_w026_000_square",
+    "original_candidates": 233,
+    "local_review_copies": 232,
+    "different_export_decisions": 0,
+    "different_export_hashes": 232,
+    "macos_nonempty_change_blocks": 286327,
+    "linux_nonempty_change_blocks": 286328,
+    "viewer_ct_samples_compared": 5570560,
+    "viewer_ct_differences": 0,
+    "viewer_overlay_differences": {
+      "PHerc0139-w026": 7,
+      "PHerc0139-w039": 4,
+      "PHerc0139-w048": 0,
+      "PHerc0139-w055": 22,
+      "PHerc0172-w070": 0
+    }
+  },
+  "sha256": {
+    "holdout.csv": "c2a66b22c25d9cd09322fb72e4e20c9d6ffd17dd2280f16347ed654c3bbeccad",
+    "blend.csv": "7cdc0b4a3edc74651d0a28f0cc4c8268c27f1a9cb7615afa23ead88063c9e439",
+    "blend.json": "018d2834066f620f908e74f9f59f318b7aa00de4141cb9cb54425d40decd84e4",
+    "crossings.csv": "a8ae6c627fdfd3191449af92493facfa133e943496d5dcc5e375d717cf94a2cf",
+    "natural_crossings.csv": "0a6c214a19738a38185a02e0975edc1d25f1dfd03a5f04dd1c3b4325a95a7c9f",
+    "coordinates.csv": "bbb2d89660d655208231c0e89d096971e19d746b179dfeec25de4a48b1ac1344",
+    "exports.csv": "a5e1ed9955416a39baca3038ecf750705224513c7c392403c22d7de4adf61fc7"
+  }
+}

@@ -54,6 +54,8 @@ For the real gap use `python gap_demo.py --fetch` (39 MB). For the edge comparis
 python check_refinement.py
 python check_pipeline.py --cache conflict-cache
 python repair/tests.py --cache conflict-cache
+python evidence/test_export.py
+python evidence/compare_runs.py
 python triage/study.py
 python triage/block/check.py
 python native/tests.py
@@ -63,7 +65,7 @@ python scanfit/real_extra.py --check
 make -C coverage test CXX=c++
 ```
 
-These checks use the setup and `conflict_demo.py --fetch` above. [Original 900-case protocol](repair/PROTOCOL.md) · [Full reproduction](repair/REPRODUCE.md) · [Independent numerical replay](evidence/README.md) · [Four-direction audit](evidence/DIRECTION_AUDIT.md) · [Offline viewer tests](check_viewers.cjs). The experiments measure trace agreement and geometric consistency. They do not establish new readable text, recovered area, community adoption or time saved.
+These checks use the setup and `conflict_demo.py --fetch` above. [Original 900-case protocol](repair/PROTOCOL.md) · [Full reproduction](repair/REPRODUCE.md) · [macOS and Linux comparison](evidence/linux-arm64/README.md) · [Independent numerical replay](evidence/README.md) · [Four-direction audit](evidence/DIRECTION_AUDIT.md) · [Offline viewer tests](check_viewers.cjs). The experiments measure trace agreement and geometric consistency. They do not establish new readable text, recovered area, community adoption or time saved.
 
 ## Credit and scope
 

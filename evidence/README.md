@@ -72,10 +72,15 @@ The [boundary survey](../scanfit/NATURAL.md) revealed a way to pass the guide te
 From the repository root, after downloading the [test meshes](../repair/REPRODUCE.md#2-fixed-geometry-experiment) to `cache`:
 
 ```sh
-python -B evidence/export_check.py --cache cache --out repeat-exports.csv
+python -B evidence/export_check.py --cache cache --local-fit --out repeat-exports.csv
 ```
 
-[The replay](export_check.py) also checks the held case against the entire target index, then restricts the stored out-of-fold scores without retraining. Add `--maps` after [building the coverage worker](../USAGE.md#setup) to run `inspect_gap.py`'s full workflow and verify the decoded block counts, report, review copy and ranking eligibility. Use a new output file each time. Both paths discard the temporary charts after checking them. Exact output digests are specific to the numerical environment.
+[The replay](export_check.py) checks the held case against the entire target index. Add `--maps` after [building the coverage worker](../USAGE.md#setup) to run `inspect_gap.py`'s full workflow and verify the decoded block counts, report, review copy and ranking eligibility. Use a new output file each time. All temporary charts are discarded after checking them.
+
+Choose the comparison that matches your question:
+
+- **Did the exporter save what this solver computed?** `--local-fit` fits the same masked benchmark crop a second time, outside the file export path, using the same solver. Every float32 bit in the saved crop must match. `local_*` fields score this rerun, including the held fit. `prior_*` fields retain the original benchmark values. The command reports output digest differences and fails on changed decisions. [Compare full runs on two platforms](linux-arm64/README.md).
+- **Can I reproduce the archived scores?** Omit `--local-fit` to check the saved normal and XYZ means at 10⁻⁶ µm absolute tolerance, check severe-error and flip counts, and restrict the stored out-of-fold ranking without retraining. A different numerical environment can fail this check even with matching decisions.
 
 ## When a review copy is wrong
 

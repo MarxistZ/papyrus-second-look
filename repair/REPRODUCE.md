@@ -63,12 +63,15 @@ These commands use about 1.92 GB of additional local cache. Run `ct_cases.py` wi
 .venv/bin/python existing_holes.py --work rerun/existing --output rerun/existing_holes.csv
 .venv/bin/python blend_check.py --out rerun
 .venv/bin/python additional.py rerun
-.venv/bin/python ../evidence/export_check.py --cache cache --out rerun/exports.csv
+.venv/bin/python ../evidence/export_check.py --cache cache --local-fit --out rerun/exports.csv
+.venv/bin/python ../evidence/compare_runs.py rerun
 ```
 
 `verify_output.py` refits the geometry, checks four methods' per-hole means against the first run with a 0.01 µm tolerance, and checks geometry against guide triangles. `native.py` uses 100 extra disjoint native-pitch holes on PHerc1667. `existing_holes.py` enumerates all 8-connected enclosed gaps on the full-resolution target files and calls the real exporter for each. `blend_check.py` makes two additional controls from the elastic predictions. These checks leave `holdout.csv` unchanged. For cross-platform comparisons use numeric tolerances rather than expecting identical PNG bytes, iteration counts or optimizer termination near a threshold. A changed input object should be investigated, never silently replaced.
 
-The last command independently replays the 233 original offers on full evaluation grids with the [current exporter](../evidence/README.md#replaying-the-current-exporter). Its `--maps` option also exercises the compiled coverage worker. This later check is separate from the original `crossings.csv` and `additional.md`.
+`export_check.py` replays the 233 original offers on full evaluation grids with the [current exporter](../evidence/README.md#replaying-the-current-exporter). With `--local-fit`, a second invocation of the same solver reads the masked benchmark crop directly. Every float32 coordinate in each exported crop must match this local prediction bit for bit. The surrounding chart must be unchanged. Add `--maps` after building the coverage worker to check the Zarr output as well.
+
+`compare_runs.py rerun` pairs the new holdout, blend, crossing and export tables with the originals and checks the local export scores against your local benchmark. Use a single numerical environment for every step. The [Linux replay](../evidence/linux-arm64/README.md) includes the tables for an example comparison. To check against the archived macOS scores at the original 10⁻⁶ µm tolerance, omit `--local-fit` and choose a separate output file. That stricter check can stop at the first square on Linux.
 
 ## Reuse on a local chart
 
