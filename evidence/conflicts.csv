@@ -1,0 +1,47 @@
+cohort,scroll,turn,rank,detected,status,hold,flagged,row,col,height,width,sites,quads,target_cross,original_cross,original_mean_movement_um,midpoint_cross,midpoint_mean_movement_um,half_cross,half_mean_movement_um,rim_cross,rim_mean_movement_um
+original,PHerc0139,26,1,42,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,206,216,52,42,37,986,1050,0,398,0.00000000,219,31.00564051,263,69.97841111,209,42.09704129
+original,PHerc0139,26,2,42,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide; triangle intersects the measured target,112,127,48,36,27,532,580,18,196,0.00000000,88,37.22191093,163,26.74905390,146,27.77384590
+original,PHerc0139,32,1,70,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,201,273,320,40,41,1056,1122,0,227,0.00000000,162,41.96780276,222,37.08047654,205,34.84796527
+original,PHerc0139,32,2,70,HOLD,possible crossing; triangle intersects a guide,124,255,138,36,39,868,928,0,203,0.00000000,80,77.04146714,153,77.95594872,92,64.54995276
+original,PHerc0139,42,1,99,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,169,238,358,38,31,690,744,0,248,0.00000000,86,54.73303919,141,31.35927905,182,26.84926958
+original,PHerc0139,42,2,99,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,104,132,134,26,35,486,532,0,146,0.00000000,67,48.97900439,68,33.00246879,118,17.01004108
+original,PHerc0139,55,1,141,HOLD,possible crossing; triangle intersects a guide,185,13,410,44,41,1188,1258,0,251,0.00000000,195,69.18753472,167,73.12882781,209,65.64261291
+original,PHerc0139,55,2,141,HOLD,distortion or fold; weak or conflicting adjacent turns; possible crossing; triangle intersects a guide; triangle intersects the measured target,80,346,255,29,26,378,418,2,67,0.00000000,46,108.07853892,54,91.58501156,47,105.92217756
+original,PHerc0172,56,1,24,REVIEW,,244,72,575,37,34,754,810,0,102,0.00000000,0,55.45118930,0,43.37164656,0,27.07006411
+original,PHerc0172,56,2,24,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,141,402,29,30,34,572,621,0,200,0.00000000,83,27.56038218,97,20.90016287,150,11.54665861
+original,PHerc0172,68,1,152,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,408,370,347,43,44,1260,1332,0,237,0.00000000,141,83.09699920,173,53.67887774,149,77.62109220
+original,PHerc0172,68,2,152,HOLD,possible crossing; triangle intersects a guide,268,65,383,31,40,736,792,0,92,0.00000000,19,104.02109476,38,73.26448814,23,78.15219265
+original,PHerc0172,80,1,140,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,432,368,447,42,46,1292,1365,0,549,0.00000000,67,79.12584319,141,42.96514193,382,21.85609128
+original,PHerc0172,80,2,140,HOLD,weak or conflicting adjacent turns; triangle intersects a guide,248,528,489,39,38,930,992,0,179,0.00000000,51,70.78045846,57,65.29096271,46,49.20068932
+original,PHerc0172,92,1,37,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,464,564,469,43,45,1295,1368,0,135,0.00000000,98,76.80064301,109,40.65258761,136,54.92472809
+original,PHerc0172,92,2,37,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,210,574,57,26,46,684,741,0,91,0.00000000,88,53.92246301,134,48.45008526,93,37.74914752
+first,PHerc0139,29,1,44,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,145,216,306,47,34,1014,1080,0,616,0.00000000,256,28.03574760,249,29.55533350,305,26.59491870
+first,PHerc0139,29,2,44,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,71,203,305,24,26,288,323,0,109,0.00000000,47,40.44842184,62,36.96568232,81,29.43845003
+first,PHerc0139,39,1,11,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,56,399,63,22,29,294,330,0,70,0.00000000,59,41.15149372,58,40.83441328,55,48.13540322
+first,PHerc0139,39,2,11,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,21,220,9,27,23,285,320,0,115,0.00000000,31,104.71070270,31,53.50258951,55,51.48739892
+first,PHerc0139,51,1,33,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,81,81,39,35,34,702,756,0,145,0.00000000,69,39.74839070,104,35.46821307,64,45.47388766
+first,PHerc0139,51,2,33,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,72,87,26,32,22,336,375,0,77,0.00000000,50,60.97101366,95,40.14572704,59,62.46043755
+first,PHerc0172,59,1,19,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,35,32,18,28,19,220,252,0,59,0.00000000,26,35.53537420,27,24.27433932,29,15.19382056
+first,PHerc0172,59,2,19,HOLD,distortion or fold; weak or conflicting adjacent turns; possible crossing; triangle intersects a guide; triangle intersects the measured target,25,50,493,27,23,285,320,1,102,0.00000000,108,73.95239671,118,76.87609328,70,56.88074283
+first,PHerc0172,71,1,132,HOLD,possible crossing; triangle intersects a guide,186,497,674,30,32,528,575,0,114,0.00000000,12,149.65984855,46,103.05797098,73,67.22953048
+first,PHerc0172,71,2,132,HOLD,triangle intersects a guide,162,484,111,33,37,725,780,0,155,0.00000000,2,95.17994023,39,89.42950275,2,96.17354209
+first,PHerc0172,83,1,188,HOLD,weak or conflicting adjacent turns; triangle intersects a guide,307,139,367,40,38,960,1023,0,158,0.00000000,6,72.65896604,70,56.61540873,9,45.68830203
+first,PHerc0172,83,2,188,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,173,132,424,46,29,798,858,0,106,0.00000000,54,52.75692497,81,30.38201596,103,36.27471102
+directions,PHerc0139,45,1,54,REVIEW,,152,137,329,22,43,490,540,0,86,0.00000000,0,86.55996684,0,61.99062375,0,67.38109805
+directions,PHerc0139,45,2,54,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,113,123,197,32,25,408,450,0,187,0.00000000,40,84.49661485,64,44.99759507,105,28.39895215
+directions,PHerc0139,58,1,48,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,72,62,392,20,37,348,390,0,72,0.00000000,56,13.98019793,63,14.61969947,64,14.21158843
+directions,PHerc0139,58,2,48,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,62,200,462,27,28,380,420,0,116,0.00000000,72,101.51171207,81,71.88432401,90,57.98765362
+directions,PHerc0172,53,1,8,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,17,51,565,21,20,156,182,0,110,0.00000000,30,36.50393893,44,15.15441708,96,5.50236289
+directions,PHerc0172,53,2,8,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,13,164,389,18,23,150,176,0,135,0.00000000,21,42.47450833,31,24.44181334,70,8.77099450
+directions,PHerc0172,62,1,33,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,184,573,252,33,33,625,676,0,119,0.00000000,29,57.53809495,42,42.04473034,84,35.29323858
+directions,PHerc0172,62,2,33,HOLD,possible crossing; triangle intersects a guide,85,567,347,25,28,340,378,0,95,0.00000000,11,64.92628538,35,46.15825012,41,42.72226868
+directions,PHerc0172,65,1,146,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,215,75,443,35,41,891,952,0,118,0.00000000,20,83.81984412,93,54.97224288,103,63.02561335
+directions,PHerc0172,65,2,146,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,139,608,246,39,35,837,896,0,174,0.00000000,116,51.24973096,166,61.47437760,126,44.66805669
+directions,PHerc0172,74,1,87,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,313,543,114,28,45,740,798,0,137,0.00000000,12,93.79692880,61,56.22279797,150,39.11184972
+directions,PHerc0172,74,2,87,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,229,550,619,38,34,780,837,0,110,0.00000000,87,77.14992109,143,69.35443527,122,45.68552737
+directions,PHerc0172,77,1,138,HOLD,distortion or fold; weak or conflicting adjacent turns; possible crossing; triangle intersects a guide; triangle intersects the measured target,348,9,142,48,40,1280,1353,2,157,0.00000000,163,102.61326094,176,88.93872601,183,69.01091088
+directions,PHerc0172,77,2,138,REVIEW,,156,380,271,32,47,936,1000,0,132,0.00000000,0,53.73393119,0,49.19015701,0,45.19801546
+directions,PHerc0172,86,1,46,HOLD,distortion or fold; weak or conflicting adjacent turns; possible crossing; triangle intersects a guide; triangle intersects the measured target,447,80,422,43,46,1330,1404,46,204,0.00000000,290,146.05870222,288,127.89099463,300,131.52193144
+directions,PHerc0172,86,2,46,HOLD,weak or conflicting adjacent turns; triangle intersects a guide,151,585,390,32,31,552,600,0,116,0.00000000,18,86.45969572,18,69.57450124,18,66.98367495
+directions,PHerc0172,89,1,30,HOLD,weak or conflicting adjacent turns; possible crossing; triangle intersects a guide,202,73,231,38,35,810,868,0,143,0.00000000,78,68.39646808,140,59.41447212,103,54.58508493
+directions,PHerc0172,89,2,30,HOLD,distortion or fold; weak or conflicting adjacent turns; possible crossing; triangle intersects a guide; triangle intersects the measured target,83,209,516,36,36,784,841,17,305,0.00000000,306,182.83625727,257,171.56362031,302,171.55352363

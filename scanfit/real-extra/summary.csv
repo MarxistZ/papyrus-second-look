@@ -1,0 +1,5 @@
+cohort,scroll,task,cases,runs,positions,distinct_indices,complete,base_hold,no_signal,zero_motion,local_hold,guide_hit_before,guide_hit_after,target_hit_before,target_hit_after,held,review_only
+study,PHerc0172,edge,2,1,336,184,2,0,0,0,0,0,0,0,0,0,2
+study,PHerc0172,enclosed,2,,5,5,2,0,0,0,0,0,0,0,0,0,2
+study,PHerc1667,edge,29,19,4872,3672,29,0,6,6,1,0,1,0,0,7,22
+supplement,PHerc0172,edge,1,1,168,168,1,0,0,0,0,0,0,0,0,0,1

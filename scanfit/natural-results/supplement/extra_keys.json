@@ -1,0 +1,37 @@
+[
+  {
+    "purpose": "missing CT",
+    "case": "PHerc0172_w059_s1_r25_c451_up",
+    "scroll": "PHerc0172",
+    "turn": 59,
+    "direction": "up",
+    "native_row": 25,
+    "native_col": 451,
+    "stride": 1,
+    "height": 12,
+    "width": 21,
+    "sites": 168,
+    "geometry_hold": "",
+    "target_hold": "",
+    "level": 0,
+    "bytes_per_chunk": 2097152,
+    "missing_bytes": 27262976,
+    "required_chunks": 13,
+    "cached_keys": [],
+    "missing_keys": [
+      "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/88/12/32",
+      "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/88/12/33",
+      "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/88/12/34",
+      "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/89/12/32",
+      "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/89/12/33",
+      "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/89/12/34",
+      "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/89/12/35",
+      "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/89/13/35",
+      "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/90/12/32",
+      "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/90/12/33",
+      "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/90/12/34",
+      "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/90/12/35",
+      "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/90/13/35"
+    ]
+  }
+]

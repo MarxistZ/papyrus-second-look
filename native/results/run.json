@@ -1,0 +1,93 @@
+{
+  "measured_utc": "2026-12-30",
+  "scope": "Direct C++ kernel on the existing 540 large interior masked windows",
+  "upstream": {
+    "repository": "https://github.com/ScrollPrize/villa",
+    "commit": "4d992c060f542cb752879f5185bbf6e938a22e83",
+    "files": {
+      "volume-cartographer/core/src/InpaintSurface.cpp": "098cc3f740eb9da327713fb226d2ed8e5c61ebf0100f875e3db165b587b7e376",
+      "volume-cartographer/core/include/vc/core/util/InpaintSurface.hpp": "cd3e9812d0858eb04b46f1b2bbcb4a02f0a917bad30994c12c24695253dcc008"
+    },
+    "call": "vc::core::util::inpaintSurfaceHoles(points)",
+    "unit_default": 0.0,
+    "max_iters_default": 2000
+  },
+  "build": {
+    "image": "debian@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c",
+    "platform": "linux/arm64",
+    "architecture_notes": "Debian 12.15, GCC 12.2.0, -std=c++17 -O2",
+    "packages": {
+      "g++-12": "12.2.0-14+deb12u1",
+      "libceres3": "2.1.0+really2.1.0+dfsg-1",
+      "libeigen3-dev": "3.4.0-4",
+      "libopencv-core406": "4.6.0+dfsg-12",
+      "libopencv-imgproc406": "4.6.0+dfsg-12",
+      "libsuitesparse-dev": "1:5.12.0+dfsg-2",
+      "libatlas3-base": "3.10.3-13"
+    },
+    "sha256_of_packages_sha256": "0847fa181c4da964224be5376eea16527bd505c6f74c05b9e220f7b12de59a5b",
+    "adapter_sha256": "9916ad767a7830e13766510c7dc430205287895f0453a7abc16a305963a898d6",
+    "observer_sha256": "39cb4c48d6268d2fd4302a6236393921862dd9b115a27c15d314be9077035d37",
+    "plain_binary_sha256": "beaf309282297742df7b2e0bf41adcf412fb9810ac48429f3a6522e2e42f0169",
+    "diagnostic_binary_sha256": "fa5e61316bd7202355acd6d765425924b827651d76d4f7ea8149be64ba07c41a",
+    "plain_extra_stderr_lines": 0,
+    "diagnostic_extra_stderr_lines": 0,
+    "run_network": "none",
+    "run_user": "65534:65534",
+    "cpus_per_container": 1,
+    "opencv_threads": 1,
+    "omp_threads": 1
+  },
+  "host_scoring": {
+    "python": "3.12.13",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "tifffile": "2026.3.3",
+    "Pillow": "12.2.0"
+  },
+  "release_inputs": {
+    "protocol_manifest_sha256": "52582b607e1c20e1d45ec13abac98c0732aa0d61d8a0eb6f82ac57eb46b98910",
+    "holdout_csv_sha256": "783d2de5c5430dac1b8551329ec0f07589a57e39a47a60283c3959275cada853",
+    "ct_test_csv_sha256": "86293d683f63fff8364661b562238938eb772d631834d0fa9effc4e3b02358be"
+  },
+  "streams": {
+    "masked_sha256": "5876db5281446763324cceccf67dc60f752aada37b0f49fd9b1035b80a4e4c85",
+    "masked_bytes": 6032880,
+    "plain_sha256": "87c30ff92abdee0adfad00ed929bd64dae839195c94a70b095dfe38e407c03ce",
+    "replay_sha256": "87c30ff92abdee0adfad00ed929bd64dae839195c94a70b095dfe38e407c03ce",
+    "matched_diagnostics_sha256": "30001dad64eb7fb0b908e6a88ec0d349b28201c62abb3d550ccd62bf4e345878",
+    "output_bytes_each": 6030720,
+    "byte_equal": true
+  },
+  "coverage": {
+    "scheduled_windows_checked": 900,
+    "requested": 540,
+    "scored": 540,
+    "withheld_vertices": 246060,
+    "filled_vertices": 246060,
+    "changed_anchors": 0,
+    "diagnostic_summaries": 540,
+    "ceres_converged": 435,
+    "ceres_no_convergence": 105,
+    "ceres_usable": 540,
+    "ct_squares": 12,
+    "ct_usable": 11
+  },
+  "artifacts": {
+    "cases.csv": "3351bae97ce6777bf38c17232a63a97fbc3fd51b20441d0f2f455100ffc1a833",
+    "ct.csv": "f22722af61cdf2183c92f042c367762bb6cbe0ef61e8153a80006067a21415d5",
+    "summary.md": "646b35e3174c88d3b0cd2f87245a71ad8a03680d65fdba525c2275b5345c4a31",
+    "figures/PHerc0139_w026_000_square.png": "e410fdddb41947d0e0bff58bd5442aa4112dc5646fd5159813827caac943a4fd",
+    "figures/PHerc0139_w032_000_square.png": "b660da5a4b4de2a6821122a15430c31659e09ef92f315a95581dc258b97abf36",
+    "figures/PHerc0139_w042_000_square.png": "690788adf1a0266cbd03f2e09fa36436cd1fd8b847001145c0db396a2aec0a9f",
+    "figures/PHerc0139_w055_000_square.png": "c403aff5b6b5b2a3580ee2b8f088dbce36906ff81b1004b5622bd5db238c481f",
+    "figures/PHerc0172_w056_000_square.png": "1a559377dd3881577da4f7b6f1a3746daaec627a8d526e274e6110e8c5f7e567",
+    "figures/PHerc0172_w068_000_square.png": "b5d0b00806492e8474a8050897dfb5557004ea0399eded18c69b32f42f5d606b",
+    "figures/PHerc0172_w080_000_square.png": "c381ce4c2a9a158d10d00b3e34d35aa2298c9f536aa0c4f7ab30f8a92a4afa05",
+    "figures/PHerc0172_w092_000_square.png": "190bf2f7e12bb64e16e350500ce5deb5c3268ce1ffc8153f9b72c206f2167bbc",
+    "figures/PHerc1667_w029_000_square.png": "5115d450c9d09a2b1410c227d360703db71d39edd68dd0c2a95b46f6c5cb6eed",
+    "figures/PHerc1667_w032_000_square.png": "5a60cf71d3593efe420d015ac0dd545bab97dc0944f6ad66d7643a818bef404c",
+    "figures/PHerc1667_w035_000_square.png": "b98cc271f7bc74879ae7c67d50a47024b929e547d53be97cabd076c4a0f8f045",
+    "figures/PHerc1667_w038_000_square.png": "0f4a7397e79ebbcf6399730408ec3276c6a7ed70e74963aa9086ee471608e1d7"
+  }
+}

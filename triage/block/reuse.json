@@ -1,0 +1,39 @@
+{
+  "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/19/21/20": [
+    "original"
+  ],
+  "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/38/33/34": [
+    "original"
+  ],
+  "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/59/24/31": [
+    "original",
+    "first"
+  ],
+  "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/30/10/23": [
+    "original"
+  ],
+  "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/49/16/21": [
+    "directions"
+  ],
+  "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/51/27/12": [
+    "original"
+  ],
+  "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/64/34/22": [
+    "original"
+  ],
+  "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/68/22/17": [
+    "directions"
+  ],
+  "PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr/0/72/36/21": [
+    "openings"
+  ],
+  "PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr/2/42/19/18": [
+    "original"
+  ],
+  "PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr/2/61/8/12": [
+    "original"
+  ],
+  "PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr/2/64/8/12": [
+    "original"
+  ]
+}

@@ -44,10 +44,13 @@ def score(model, xs):
 def inspect(model, record):
     if record.get("status") == "HOLD" or record.get("hold"):
         return {"status": "HOLD", "reason": record.get("hold") or "original veto"}
-    if (record.get("status") != "REVIEW" or record.get("panel") is not False
+    if (record.get("status") != "REVIEW" or record.get("panel") is not False or "ct" in record
+            or record.get("refit")
             or record.get("guided_ok") is not True or record.get("cross_any") != 0
+            or record.get("target_intersections", {}).get("cross_any") != 0
+            or record.get("patch_cross_any") != 0
             or not 341 <= record.get("sites", 0) <= 529):
-        return {"status": "UNRANKED", "reason": "Missing checks, panel or outside studied size range"}
+        return {"status": "UNRANKED", "reason": "Missing checks, CT fit, refit, panel or outside studied size range"}
     xs = features(record)
     raw, contributions = score(model, xs)
     ordered = sorted(zip(FEATURES, contributions), key=lambda x: -x[1])

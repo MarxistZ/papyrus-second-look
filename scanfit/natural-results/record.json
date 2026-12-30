@@ -1,0 +1,70 @@
+{
+  "run_date_utc": "2026-12-30",
+  "execution": "Offline; one CPU thread; bytecode disabled; two existing read-only caches",
+  "versions": {
+    "python": "3.12.13",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "Pillow": "12.2.0",
+    "tifffile": "2026.3.3"
+  },
+  "input_manifests": [
+    "repair/sha256.json",
+    "scanfit/mesh-sha256.json",
+    "scanfit/scan-sha256.json"
+  ],
+  "plan_sha256": "cabfdfb1d05e299c88e477d2461c2da1dfabbfd5c556486929132d577b5bd5b1",
+  "study": {
+    "charts": 63,
+    "targets": 43,
+    "distinct_cached_ct_chunks": 1256,
+    "oriented_placements": 166202294,
+    "panel_starts": 12103,
+    "edge_runs": 944,
+    "enclosed_components": 6,
+    "fitted_edges": 2102,
+    "fitted_enclosed": 5,
+    "complete_ct": 34,
+    "old_geometry_pass_panels": 43,
+    "old_geometry_pass_enclosed": 2,
+    "old_guide_ct_pass": 2,
+    "post_hoc_target_checks": 77,
+    "post_hoc_geometry_pass_panels": 31,
+    "post_hoc_geometry_pass_enclosed": 2,
+    "final_ct_review": 0,
+    "additional_original_stride_starts": 1223,
+    "additional_original_geometry_pass": 1
+  },
+  "validation": [
+    "First-stage outcomes reproduced unchanged on the rerun with the additional target veto.",
+    "Independent rectangular filters reproduced all edge placements.",
+    "The four nominations and the second overlapping guide-stage pass were refitted.",
+    "Exhaustive bounding-box recheck matched all affected quad counts for both w035 panels.",
+    "Two audits agreed on reported sections, budgets, proximity, summary and crossing witnesses."
+  ],
+  "code": "MIT; see the repository licence",
+  "data": "Vesuvius Challenge, https://scrollprize.org/data, CC BY-NC 4.0. See NATURAL.md for full attribution and changes.",
+  "sha256_relative_to_scanfit": {
+    "NATURAL.md": "e96f08814d6e1bafafcd005e49c8eba94cc177bad17e7f6d9654ee4509835c9d",
+    "NATURAL_PLAN.md": "cabfdfb1d05e299c88e477d2461c2da1dfabbfd5c556486929132d577b5bd5b1",
+    "natural-results/audit/PHerc1667_w035_s1_r1353_c1590_right.png": "64cae8c548d726d9400aea904411297eb080022ea8e127802936728ec197662b",
+    "natural-results/audit/PHerc1667_w035_s1_r1353_c1590_right_crossings.png": "8f5906c24a09c707283524c279248522aedd6eafec6813655509f5b247ccdc9d",
+    "natural-results/audit/checks.json": "5924b7b56d7d94d48d750324f6b3c5b79f8a212a74b7529eedd1328f600989b2",
+    "natural-results/audit/summary.csv": "158903a1a004742372b88389c5fcf1a405668ba6b5604b9396e13cfb546e8d17",
+    "natural-results/audit/witnesses.csv": "413a67383d8373838773da4ba39ae5dad9c37dbecb6b13a9e81f657b3e2e9438",
+    "natural-results/study/charts.csv": "0a88210652d5c43f579455146beff6f8a1917be9c0f20ad3d0746825694391f4",
+    "natural-results/study/directions.csv": "f5e30cbe69859ecf18c21169d289c089ff9962b56322ed5f364effd1f243d19e",
+    "natural-results/study/inventory.json": "14f60f46eb579ef46cd68971ca7b16b5c4f66cbcaacb3cfc34ac63b3977a3e39",
+    "natural-results/study/requests.json": "b83166ca7319772fa6f3442f0027aa5039326d1ed19014cf7b5b7ebae987ce44",
+    "natural-results/study/trials.csv": "dcf81922942a1cdbf016a99b361bbe6a47bf90652662f3d79a4d250aed28c37d",
+    "natural-results/study/windows.csv": "1830185203a27496db2b60e9b56619ade70bb0fd54247fbd2344f88bbfd175c4",
+    "natural-results/supplement/extra_keys.json": "0ea6d940b19029795e061635196a613a9e41806b1c2a3d69379734601aa67fe0",
+    "natural-results/supplement/overlaps.csv": "fe391ce69dc19f8d18c57cf35b189ba8e3b29c1d65220aa95a65c6e37038357e",
+    "natural.py": "a16c0be0d2d386540022ceb2e7b609fa868e1ce767f8dc02900606a734caf979",
+    "natural_audit.py": "fa33497a37e7b111e33d2d7b83765cb916502ac902484168b5c827aba75ccfe9",
+    "natural_overlaps.py": "df6a2d12c2c6bce752021ec8a32a757a89da6babc032255c69ef10ebb974b6b0",
+    "natural_plate.py": "8951a4f845ab8161999419127372016ebb1be99c97700ee69d590c7995faa71c",
+    "natural_search.py": "51bc78222708c0b81e2c50649e7417300bda3466e5efb39d0f3792905568bb86",
+    "natural_target.py": "416ed73edd7de5566ba9dcd1196804301ad88a333b19be351fb0dca4006ddf10"
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "inputs": {
+    "fresh.csv": "a1bc30a4a6d98145f2e544f95857a7c609e39cc85ccc99850c66dffc86266b04",
+    "windows.json": "0e78d99dfe41bc86b9984f394f6f2065d27037dc5f27c113742dcb7a2a12605a",
+    "triplets.json": "b5faa09e70b9382f2c843ed860921e3c45a2247a9b51174d5be95251279571ed",
+    "chunks.json": "63daea5cfca1545cd457534f98c8a222a30cf91b32c9e09a9e100c383c1b73fa",
+    "mesh-sha256.json": "98dec66cf7ec2989bdc31426c0f07b9b6f9ca474885f233f7f5ed69d6f692953",
+    "scan-sha256.json": "2f0e1ebc356c845ed6d4bb9f3d97f96db7e896f0e0093a9433be4a08574bf385"
+  },
+  "images": {
+    "index.png": {
+      "cases": 42,
+      "pixels": "1e8921e730b181d25c8d86ae0fd8d4e938339ac4c6c7c46f788128abeffea084",
+      "sha256": "1fa386ba5d286c6370561072e142faea5dc7eae222217903896644d1efcf66eb"
+    },
+    "PHerc0139_w039_000_top.png": {
+      "level": 0,
+      "pitch_um": 9.362,
+      "xy": {
+        "z": 7470,
+        "centre_xy": [
+          3622.559274,
+          4553.78456
+        ],
+        "right_xy": [
+          -0.96847329,
+          0.2491174
+        ],
+        "width_um": 900,
+        "requested_width_um": 900,
+        "height_px": 189,
+        "width_px": 441,
+        "unavailable_zyx_by_width_um": {}
+      },
+      "chart_step_um": 187.239997,
+      "surface_shape": [
+        243,
+        441
+      ],
+      "shared_window": [
+        18.324685497283937,
+        175.89875747680665
+      ],
+      "zero_samples": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fit_chunks": 16,
+      "display_chunks": 14,
+      "display_only_zyx": [],
+      "case": "PHerc0139_w039_000_top",
+      "selection": "First eligible edge on this scroll",
+      "worse_sites": 47,
+      "eligible": true,
+      "change_um": -9.45442023,
+      "over100": [
+        0,
+        0
+      ],
+      "pixels": "8751c739c25bcf7f2de49568b0e7a737dfb5fb629937e586f9c9c5a35399e9cc",
+      "sha256": "ae43190de25d8791aa7e3b9eeac21fd5260e1045435c9d49a434fa59ddf54fa6"
+    },
+    "PHerc0172_w059_000_top.png": {
+      "level": 0,
+      "pitch_um": 7.91,
+      "xy": {
+        "z": 4102,
+        "centre_xy": [
+          6469.887678,
+          2094.592104
+        ],
+        "right_xy": [
+          -0.72836875,
+          -0.68518535
+        ],
+        "width_um": 900,
+        "requested_width_um": 900,
+        "height_px": 189,
+        "width_px": 441,
+        "unavailable_zyx_by_width_um": {}
+      },
+      "chart_step_um": 158.199998,
+      "surface_shape": [
+        243,
+        441
+      ],
+      "shared_window": [
+        10.735588216781615,
+        155.49259414672852
+      ],
+      "zero_samples": [
+        10,
+        6,
+        2,
+        81
+      ],
+      "fit_chunks": 18,
+      "display_chunks": 17,
+      "display_only_zyx": [],
+      "case": "PHerc0172_w059_000_top",
+      "selection": "First eligible edge on this scroll",
+      "worse_sites": 67,
+      "eligible": true,
+      "change_um": -3.78371633,
+      "over100": [
+        0,
+        0
+      ],
+      "pixels": "48a5413163fbebe4d7420f1125845a8b3658c7ff3f67d995c5b036308d743c40",
+      "sha256": "f8b7a73b6fa9948a5a6574e6aeebfb507b8c40c56df8045444a9943c442114a0"
+    },
+    "PHerc1667_w012_000_top.png": {
+      "level": 2,
+      "pitch_um": 9.596,
+      "xy": {
+        "z": 7481,
+        "centre_xy": [
+          1943.675527,
+          2266.896108
+        ],
+        "right_xy": [
+          -0.98196597,
+          0.18905777
+        ],
+        "width_um": 900,
+        "requested_width_um": 900,
+        "height_px": 189,
+        "width_px": 441,
+        "unavailable_zyx_by_width_um": {}
+      },
+      "chart_step_um": 143.939998,
+      "surface_shape": [
+        243,
+        441
+      ],
+      "shared_window": [
+        31.37581127166748,
+        188.63265731811526
+      ],
+      "zero_samples": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fit_chunks": 9,
+      "display_chunks": 9,
+      "display_only_zyx": [],
+      "case": "PHerc1667_w012_000_top",
+      "selection": "First eligible edge on this scroll",
+      "worse_sites": 21,
+      "eligible": true,
+      "change_um": -13.6701361,
+      "over100": [
+        4,
+        0
+      ],
+      "pixels": "eb4c104e8422484d6c39c0a02dab56aa80759755ffe20f0102210250151b0bdd",
+      "sha256": "e052a5102b3317f919e6047650b9ac677a8c49f6a757d1d5a57f2c209ca96781"
+    },
+    "PHerc0172_w071_001_top.png": {
+      "level": 0,
+      "pitch_um": 7.91,
+      "xy": {
+        "z": 6396,
+        "centre_xy": [
+          7011.072697,
+          2637.837784
+        ],
+        "right_xy": [
+          -0.72347458,
+          -0.69035102
+        ],
+        "width_um": 900,
+        "requested_width_um": 900,
+        "height_px": 189,
+        "width_px": 441,
+        "unavailable_zyx_by_width_um": {}
+      },
+      "chart_step_um": 158.199998,
+      "surface_shape": [
+        243,
+        441
+      ],
+      "shared_window": [
+        12.078793268203736,
+        170.11073883056642
+      ],
+      "zero_samples": [
+        6,
+        7,
+        5,
+        17
+      ],
+      "fit_chunks": 15,
+      "display_chunks": 18,
+      "display_only_zyx": [
+        [
+          49,
+          21,
+          54
+        ],
+        [
+          50,
+          20,
+          53
+        ],
+        [
+          50,
+          21,
+          54
+        ]
+      ],
+      "case": "PHerc0172_w071_001_top",
+      "selection": "Largest increase among 28 edges",
+      "worse_sites": 101,
+      "eligible": true,
+      "change_um": 3.12109139,
+      "over100": [
+        75,
+        80
+      ],
+      "pixels": "607074e14f39466b335c012a40e2bbc17e2d9f68483111f4062b3b510042d366",
+      "sha256": "46de953d526bbd72897ae0ec6d1744d559a1c9ef5c09fa45270d9d152cb303e7"
+    },
+    "PHerc0172_w071_001_interior.png": {
+      "level": 0,
+      "pitch_um": 7.91,
+      "xy": {
+        "z": 6266,
+        "centre_xy": [
+          7020.00272,
+          2634.581943
+        ],
+        "right_xy": [
+          -0.71235259,
+          -0.70182176
+        ],
+        "width_um": 800,
+        "requested_width_um": 900,
+        "height_px": 189,
+        "width_px": 441,
+        "unavailable_zyx_by_width_um": {
+          "900": [
+            [
+              48,
+              21,
+              54
+            ]
+          ]
+        }
+      },
+      "chart_step_um": 158.199998,
+      "surface_shape": [
+        441,
+        441
+      ],
+      "shared_window": [
+        10.755854549407958,
+        167.7198133850097
+      ],
+      "zero_samples": [
+        14,
+        18,
+        14,
+        72
+      ],
+      "fit_chunks": 26,
+      "display_chunks": 24,
+      "display_only_zyx": [],
+      "case": "PHerc0172_w071_001_interior",
+      "selection": "Largest increase among all 42 cases",
+      "worse_sites": 130,
+      "eligible": true,
+      "change_um": 5.95150328,
+      "over100": [
+        0,
+        0
+      ],
+      "pixels": "909cf4e38e7c755b3a617534222cbac074338c81238eee24107597a822e0dd98",
+      "sha256": "d8acaf7f2ea3b7f2e8ebc65cac1df53917c250b616d162ff5083ac5aa22a8615"
+    },
+    "PHerc0139_w029_000_bottom.png": {
+      "level": 0,
+      "pitch_um": 9.362,
+      "xy": {
+        "z": 7747,
+        "centre_xy": [
+          3957.16685,
+          3079.461701
+        ],
+        "right_xy": [
+          0.44103547,
+          0.89748967
+        ],
+        "width_um": 900,
+        "requested_width_um": 900,
+        "height_px": 189,
+        "width_px": 441,
+        "unavailable_zyx_by_width_um": {}
+      },
+      "chart_step_um": 187.239997,
+      "surface_shape": [
+        243,
+        441
+      ],
+      "shared_window": [
+        19.134083213806154,
+        174.0236947631836
+      ],
+      "zero_samples": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fit_chunks": 17,
+      "display_chunks": 18,
+      "display_only_zyx": [
+        [
+          61,
+          23,
+          31
+        ]
+      ],
+      "case": "PHerc0139_w029_000_bottom",
+      "selection": "First held edge to pass after the CT step",
+      "worse_sites": 70,
+      "eligible": false,
+      "change_um": -5.1244579,
+      "over100": [
+        25,
+        24
+      ],
+      "pixels": "c694b1531f068000ba83e3b08bdbcb9283c1ddf084e5547ad5ea965610a9fd65",
+      "sha256": "620b0339a51c2d89664d6d5445c4f0270ae3e4408eb4e245730e86d2250cccb3"
+    }
+  }
+}

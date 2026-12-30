@@ -1,0 +1,294 @@
+{
+  "requests_sha256": "dad9bec963ac8dfd8a742a2f14c5a59b528ced2b92fefc93e56647cb142e213e",
+  "scan_sha256": "0d2ee17180ddb04203201336a36788b2af6d831a4ef42660078a856aa6eb704c",
+  "versions": {
+    "python": "3.12.13",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "tifffile": "2026.3.3",
+    "Pillow": "12.2.0"
+  },
+  "charts": 22,
+  "ct_blocks": 119,
+  "sparse_blocks": 3,
+  "cases": 34,
+  "target_rechecks": 68,
+  "target_intersection_pairs": 0,
+  "guide_intersection_pairs": 26,
+  "data_credit": "Vesuvius Challenge \u2013 CT Scans of Herculaneum Papyri. https://scrollprize.org/data CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/",
+  "tables": {
+    "trials.csv": "6a4d8c36485b4e8cec1beb5e82a55674c0dbc3689482bae7714b196a06bd01f0",
+    "summary.csv": "41f0cd0ff637fbe147245a1c2353679e9df4fafd35e11a3ecf5e0189df88ec83",
+    "overlaps.csv": "40c9f22e7711426cea4d84f3edb7714f9f082aa142c68e91b63bd83b6fee7f85",
+    "guide-pairs.csv": "72556e06c5101bd234481a097e2b6ee9ee649d6088fc27198fe0dc35296af9b7"
+  },
+  "images": {
+    "w068.png": {
+      "case": "PHerc0172_w068_s1_r602_c634_inside",
+      "decision": "REVIEW ONLY",
+      "xy": {
+        "z": 2166,
+        "center_xy": [
+          3127.7668466760583,
+          1951.2940307085505
+        ],
+        "right_xy": [
+          0.5267810113680799,
+          -0.8500010388593787
+        ],
+        "width_um": 1000,
+        "pixels": [
+          441,
+          179
+        ],
+        "bar_um": 100
+      },
+      "contrast": [
+        9.881593704223633,
+        163.6969757080078
+      ],
+      "ct_level": 0,
+      "ct_pitch_um": 7.91,
+      "surface_size": [
+        441,
+        441
+      ],
+      "nonzero_pixels": [
+        194448,
+        194448,
+        78840
+      ],
+      "sha256": "c19ff557828c3b18adc91cd4640dbf44aeeb827690a6c45ce381dfcdd9ccde2e",
+      "rgb_sha256": "027f70d00d29e38af92d4e38e598b3e59f9f6fa5ef5eba48fd92549382e48857"
+    },
+    "w070.png": {
+      "case": "PHerc0172_w070_s1_r221_c38_inside",
+      "decision": "REVIEW ONLY",
+      "xy": {
+        "z": 9329,
+        "center_xy": [
+          2639.9302559794282,
+          4615.532968926203
+        ],
+        "right_xy": [
+          0.8508229107966414,
+          0.5254525425416937
+        ],
+        "width_um": 1200,
+        "pixels": [
+          441,
+          179
+        ],
+        "bar_um": 100
+      },
+      "contrast": [
+        15.980988502502441,
+        160.1111297607422
+      ],
+      "ct_level": 0,
+      "ct_pitch_um": 7.91,
+      "surface_size": [
+        441,
+        441
+      ],
+      "nonzero_pixels": [
+        194481,
+        194481,
+        78905
+      ],
+      "sha256": "5ee05f91cbd84eff43c3ebd121b10ec19eaf6fad504b82b1993afb17b7ea4873",
+      "rgb_sha256": "db79b9fe19bb23a5549f09ad85197f62e6f6e463368c425d961e9c36b64239d0"
+    },
+    "w059.png": {
+      "case": "PHerc0172_w059_s1_r25_c452_up",
+      "decision": "REVIEW ONLY",
+      "xy": {
+        "z": 11542,
+        "center_xy": [
+          4361.664081894467,
+          1601.6668583468431
+        ],
+        "right_xy": [
+          0.9720039288372344,
+          0.23496459802485256
+        ],
+        "width_um": 1200,
+        "pixels": [
+          441,
+          179
+        ],
+        "bar_um": 100
+      },
+      "contrast": [
+        7.345826301574707,
+        158.67294311523438
+      ],
+      "ct_level": 0,
+      "ct_pitch_um": 7.91,
+      "surface_size": [
+        441,
+        243
+      ],
+      "nonzero_pixels": [
+        107149,
+        107157,
+        78864
+      ],
+      "sha256": "ec2d8c45fbdce4140b76f7503349b1dfd4bf2c6bd6ed598d62c469356f1c6460",
+      "rgb_sha256": "c383a067201f00416c2b04a86cd596649a46324c1c337f90ca75069e1d42dbb4"
+    },
+    "w012.png": {
+      "case": "PHerc1667_w012_s1_r960_c753_right",
+      "decision": "REVIEW ONLY",
+      "xy": {
+        "z": 4457,
+        "center_xy": [
+          1756.4999745735045,
+          2149.1478480334827
+        ],
+        "right_xy": [
+          0.4944726786211297,
+          -0.8691931719113106
+        ],
+        "width_um": 450,
+        "pixels": [
+          441,
+          179
+        ],
+        "bar_um": 100
+      },
+      "contrast": [
+        35.52943389892578,
+        47.2350862121582
+      ],
+      "ct_level": 2,
+      "ct_pitch_um": 9.596,
+      "surface_size": [
+        441,
+        243
+      ],
+      "nonzero_pixels": [
+        107163,
+        107163,
+        78939
+      ],
+      "sha256": "15cc09026291cbea52cc731a75eabd6d7970d161f3e3444dc735b8f3ade6ad7f",
+      "rgb_sha256": "e4221679604fa386cc82c853c2358d3a1abcecc0f1bb8a4b73a14e1170afa6fd"
+    },
+    "hold.png": {
+      "case": "PHerc1667_w031_s1_r192_c284_up",
+      "decision": "HOLD",
+      "xy": {
+        "z": 1790,
+        "center_xy": [
+          847.113465932626,
+          1537.8165679711094
+        ],
+        "right_xy": [
+          0.09652754927494184,
+          -0.9953303131277441
+        ],
+        "width_um": 1200,
+        "pixels": [
+          441,
+          179
+        ],
+        "bar_um": 100
+      },
+      "contrast": [
+        0.0,
+        255.0
+      ],
+      "ct_level": 2,
+      "ct_pitch_um": 9.596,
+      "surface_size": [
+        441,
+        243
+      ],
+      "nonzero_pixels": [
+        150,
+        150,
+        0
+      ],
+      "sha256": "49becf73d962b39663c04484712bde95096ca885bb6047de0e56216522032f87",
+      "rgb_sha256": "6815d7dc1bf71e99ba711991da6623cc98eb8abaa4ee21b3e43a4385b08be141"
+    },
+    "guide-crossing.png": {
+      "case": "PHerc1667_w033_s1_r821_c1475_right",
+      "decision": "HOLD",
+      "guide_turn": 34,
+      "ct_pitch_um": 9.596,
+      "crossing_levels": [
+        5033,
+        5034,
+        5035,
+        5036,
+        5037,
+        5038,
+        5039,
+        5040,
+        5041,
+        5042,
+        5043,
+        5044,
+        5045
+      ],
+      "sections": [
+        {
+          "z": 5033,
+          "center_xy": [
+            1003.8172465738336,
+            2479.5771677267585
+          ],
+          "crossings_xy": [
+            [
+              1003.8172465738336,
+              2479.5771677267585
+            ]
+          ]
+        },
+        {
+          "z": 5039,
+          "center_xy": [
+            1003.590755622711,
+            2489.60706020303
+          ],
+          "crossings_xy": [
+            [
+              1003.590755622711,
+              2489.60706020303
+            ]
+          ]
+        },
+        {
+          "z": 5045,
+          "center_xy": [
+            986.282397336388,
+            2482.442600858448
+          ],
+          "crossings_xy": [
+            [
+              986.282397336388,
+              2482.442600858448
+            ]
+          ]
+        }
+      ],
+      "right_xy": [
+        -0.8071463519970443,
+        -0.5903513923570127
+      ],
+      "width_voxels": 36,
+      "pixels": [
+        441,
+        179
+      ],
+      "contrast": [
+        22.065104293823243,
+        166.61601440429686
+      ],
+      "sha256": "65741d49cd3b830a8e3e609eb08b976851a62b4722ad69638d296b6886501c6e",
+      "rgb_sha256": "1f5012bbfba4fb8779b26538250155cb10115eca27e9e720b0f710a7306476fb"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Withheld chart positions · independent controls</title>
+<style>
+body{margin:0;font:14px/1.38 var(--font-sans,system-ui);color:var(--foreground,#202e36)}
+h2{font-size:16px;margin:0}h3{font-size:14px;margin:16px 0 4px}
+small{font-size:12px}figure{margin:0}
+.row{display:grid;grid-template-columns:minmax(138px,34%) 1fr 52px;align-items:center;gap:6px;
+font-size:12px;margin:4px 0}.row b{text-align:right;font-variant-numeric:tabular-nums}
+svg{width:100%;height:12px}figcaption{margin-top:14px;font-size:12px}
+</style><body><figure><h2>Mean absolute error along the withheld normal (µm)</h2>
+<small>One vote per case. Lower is better. Each panel has its own zero-based scale.</small>
+<h3>Large openings · 540 cases</h3>
+<div class="row"><span>Masked TPS</span><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="100.00000" height="10" fill="#7186a1"/></svg><b>50.13</b></div>
+<div class="row"><span>Curvature start</span><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="89.11555" height="10" fill="#7186a1"/></svg><b>44.68</b></div>
+<div class="row"><span>50:50 blend</span><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="64.92886" height="10" fill="#7186a1"/></svg><b>32.55</b></div>
+<div class="row"><span>Rim correction</span><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="58.79895" height="10" fill="#088878"/></svg><b>29.48</b></div>
+<h3>Small openings · 180 cases</h3>
+<div class="row"><span>Masked TPS</span><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="100.00000" height="10" fill="#7186a1"/></svg><b>11.80</b></div>
+<div class="row"><span>Curvature start</span><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="77.45121" height="10" fill="#7186a1"/></svg><b>9.14</b></div>
+<div class="row"><span>Rim correction</span><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="88.26349" height="10" fill="#088878"/></svg><b>10.42</b></div>
+<h3>Follow-up openings · 14 cases</h3>
+<div class="row"><span>Masked TPS</span><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="100.00000" height="10" fill="#7186a1"/></svg><b>32.18</b></div>
+<div class="row"><span>Curvature start</span><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="77.36755" height="10" fill="#7186a1"/></svg><b>24.90</b></div>
+<div class="row"><span>Rim correction</span><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="41.16444" height="10" fill="#7186a1"/></svg><b>13.25</b></div>
+<div class="row"><span>Rim + CT (SSD)</span><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="36.44028" height="10" fill="#7186a1"/></svg><b>11.73</b></div>
+<div class="row"><span>Midpoint + CT</span><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="38.67473" height="10" fill="#7186a1"/></svg><b>12.45</b></div>
+<div class="row"><span>Rim + CT</span><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="36.97556" height="10" fill="#088878"/></svg><b>11.90</b></div>
+<h3>Follow-up edges · 28 cases</h3>
+<div class="row"><span>Rim correction</span><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="100.00000" height="10" fill="#7186a1"/></svg><b>51.39</b></div>
+<div class="row"><span>Rim + CT (SSD)</span><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="85.70011" height="10" fill="#7186a1"/></svg><b>44.04</b></div>
+<div class="row"><span>Midpoint + CT</span><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="84.22060" height="10" fill="#7186a1"/></svg><b>43.28</b></div>
+<div class="row"><span>Rim + CT</span><svg aria-hidden="true" viewBox="0 0 100 10" preserveAspectRatio="none"><rect width="85.15840" height="10" fill="#088878"/></svg><b>43.76</b></div>
+<figcaption>Midpoint + CT and Rim + CT share the same valid ray indices; 18 rays were excluded across two edge cases. SSD uses all original rim rays. TPS and the curvature start are independent geometry formulas. No native VC3D or full Scrollphase run.<br>Data: Vesuvius Challenge, CT Scans of Herculaneum Papyri · CC BY-NC 4.0. Released chart positions masked, estimated and scored. Full credit in README.md.</figcaption></figure></body></html>

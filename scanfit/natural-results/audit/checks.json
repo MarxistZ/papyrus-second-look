@@ -1,0 +1,236 @@
+{
+  "placements": 166202294,
+  "selected": 2107,
+  "refitted": 5,
+  "proximity": [
+    {
+      "case": "PHerc0139_w040_s1_r27_c263_up",
+      "surface": "original",
+      "native_charts": 27,
+      "proposed_sites": 168,
+      "radius_um": 374.47999441981324,
+      "min_distance_um": 57.45074694881003,
+      "nearest": {
+        "turn": 41,
+        "row": 18,
+        "col": 268
+      },
+      "exact_matches": 0,
+      "within_half_native_step": 15
+    },
+    {
+      "case": "PHerc0172_w059_s1_r25_c452_up",
+      "surface": "original",
+      "native_charts": 21,
+      "proposed_sites": 168,
+      "radius_um": 316.39999528527267,
+      "min_distance_um": 82.14836069570916,
+      "nearest": {
+        "turn": 58,
+        "row": 48,
+        "col": 467
+      },
+      "exact_matches": 0,
+      "within_half_native_step": 0
+    },
+    {
+      "case": "PHerc1667_w035_s1_r1353_c1590_right",
+      "surface": "original",
+      "native_charts": 15,
+      "proposed_sites": 168,
+      "radius_um": 95.9599985700846,
+      "min_distance_um": 14.761657037870533,
+      "nearest": {
+        "turn": 35,
+        "row": 1377,
+        "col": 193
+      },
+      "exact_matches": 0,
+      "within_half_native_step": 29
+    },
+    {
+      "case": "PHerc1667_w035_s1_r1353_c1590_right",
+      "surface": "local",
+      "native_charts": 15,
+      "proposed_sites": 168,
+      "radius_um": 95.9599985700846,
+      "min_distance_um": 8.232578216521345,
+      "nearest": {
+        "turn": 35,
+        "row": 1354,
+        "col": 191
+      },
+      "exact_matches": 0,
+      "within_half_native_step": 37
+    },
+    {
+      "case": "PHerc1667_w012_s1_r960_c753_right",
+      "surface": "original",
+      "native_charts": 15,
+      "proposed_sites": 168,
+      "radius_um": 95.9599985700846,
+      "min_distance_um": 47.299258089959515,
+      "nearest": {
+        "turn": 12,
+        "row": 960,
+        "col": 756
+      },
+      "exact_matches": 0,
+      "within_half_native_step": 0
+    },
+    {
+      "case": "PHerc1667_w035_s1_r1354_c1590_right",
+      "surface": "original",
+      "native_charts": 15,
+      "proposed_sites": 168,
+      "radius_um": 95.9599985700846,
+      "min_distance_um": 16.735257003857367,
+      "nearest": {
+        "turn": 35,
+        "row": 1356,
+        "col": 188
+      },
+      "exact_matches": 0,
+      "within_half_native_step": 30
+    },
+    {
+      "case": "PHerc1667_w035_s1_r1354_c1590_right",
+      "surface": "local",
+      "native_charts": 15,
+      "proposed_sites": 168,
+      "radius_um": 95.9599985700846,
+      "min_distance_um": 9.390805978552947,
+      "nearest": {
+        "turn": 35,
+        "row": 1377,
+        "col": 194
+      },
+      "exact_matches": 0,
+      "within_half_native_step": 41
+    }
+  ],
+  "collision_plates": [
+    {
+      "case": "PHerc1667_w035_s1_r1353_c1590_right",
+      "crossing_levels": [
+        7241,
+        7242,
+        7243,
+        7244,
+        7245,
+        7246,
+        7247,
+        7248,
+        7249,
+        7250,
+        7251,
+        7252,
+        7253,
+        7254,
+        7255,
+        7256,
+        7257,
+        7258,
+        7334
+      ],
+      "covered_levels": [
+        7241,
+        7242,
+        7243,
+        7244,
+        7245,
+        7246,
+        7247,
+        7248,
+        7249,
+        7250,
+        7251,
+        7252,
+        7253,
+        7254,
+        7255,
+        7256,
+        7257,
+        7258,
+        7334
+      ],
+      "display_chunks_zyx": [
+        [
+          56,
+          17,
+          6
+        ],
+        [
+          56,
+          17,
+          7
+        ],
+        [
+          56,
+          18,
+          6
+        ],
+        [
+          56,
+          18,
+          7
+        ],
+        [
+          57,
+          17,
+          7
+        ],
+        [
+          57,
+          18,
+          7
+        ]
+      ],
+      "display_width_voxels": 64.0,
+      "display_height_voxels": 32.0,
+      "horizontal_xy": [
+        -0.37767518062851224,
+        -0.9259381501683689
+      ],
+      "contrast": [
+        25.622757625579833,
+        191.3683502197266
+      ],
+      "sections": [
+        {
+          "z": 7241,
+          "center_xy": [
+            883.0513480953337,
+            2276.1107848993634
+          ],
+          "line_crossings": [
+            0,
+            1
+          ]
+        },
+        {
+          "z": 7250,
+          "center_xy": [
+            894.7055996182061,
+            2291.4995322809723
+          ],
+          "line_crossings": [
+            1,
+            1
+          ]
+        },
+        {
+          "z": 7334,
+          "center_xy": [
+            927.8850552519314,
+            2286.0798598603656
+          ],
+          "line_crossings": [
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+scroll,stride,task,placements,runs,candidates,selected,anchors_cached,fit_failed,geometry_pass,geometry_after_target,outside_margin,incomplete,covered,no_signal,original_hold_covered,local_hold_covered,new_hold,guide_ct_pass,target_cross_before,target_cross_after,ct_review
+PHerc0139,1,inside,,,2,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+PHerc0139,1,panel,9134400,102,1039,199,0,0,0,0,0,199,0,0,0,0,0,0,0,0,0
+PHerc0172,1,inside,,,3,3,1,0,2,2,0,3,0,0,0,0,0,0,0,0,0
+PHerc0172,1,panel,20884890,68,462,134,0,0,2,2,0,134,0,0,0,0,0,0,0,0,0
+PHerc1667,1,inside,,,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+PHerc1667,1,panel,123003302,759,10518,1740,44,0,41,29,62,1644,34,0,32,32,0,2,13,13,0
+PHerc1667,3,panel,13179702,15,84,29,0,0,0,0,2,27,0,0,0,0,0,0,0,0,0
